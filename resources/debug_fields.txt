@@ -1,0 +1,28 @@
+# Fields that only exist for bench / firmware debugging.
+# One regular expression per line; a field matching any line is in the "debugging fields" group.
+# Lines starting with # and blank lines are ignored. The TunerStudio tab has a checkbox that
+# adds or removes this whole group.
+#
+# firmware debug counters and startup diagnostics
+^debugTimer[0-9]+$
+^adcWouldHaveCrashed$|^adcDidStartWasFalse$
+^hwEventCounters[0-9]+$
+# bench test harness
+^(testBenchIter|isRunningBench|isBenchTest)$
+# scheduler heartbeat / jitter counters (used to measure loop timing on the bench)
+^(time_domain_[0-9]+hz(?:counter)?|time_toggle_[0-9]+ms)$
+^timeGaps[0-9]+ms$
+# flash / SD / tuning storage internals and boot-time tune-copy status
+^(lastFlashWriteDuration|flashWrites|flashWriteErrors|flashErases|flashEraseErrors|lastSdWriteDuration|sdWriteCount|sdWriteErrors|storageThreadLoops)$
+^(burnRequestCnt|tuneWriteId|bootFlashWriteId|bootSdWriteId|bootConfigPrimaryStatus|bootConfigBackupStatus|burnTimer|flashIntEraseCnt|intFlashWaitWhileBusyCnt)$
+# solenoid test pulses from the bench test dialog
+^(boostSolenoidTestActive|lowerWgSolenoidTestActive)$
+# CAN button-box scratch channels (only bench test / button box writes them)
+^(canBoxTracTrim|lastCanButtonSeen|lastCanButtonFoundIdx)$
+#
+# Trigger logger / trigger scope / sync channels are deliberately NOT in this group:
+# toothLogReady, triggerScopeReady, triggerPrimaryRise/Fall, triggerSecondaryRise/Fall,
+# triggerChannel1/2, triggerElapsedUs, triggerPageRefreshFlag, triggerDecoderBaseResetState,
+# trgsynchronizationCounter and trgvvt* (cam position / tooth durations).
+# TunerStudio reads these for the Trigger Logger and the trigger page gauges, so they must
+# stay in the log even while debugging fields are excluded.

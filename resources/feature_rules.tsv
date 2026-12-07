@@ -1,0 +1,331 @@
+# feature rules for the Log Profile Helper
+# columns: feature <TAB> setting <TAB> disabled_value <TAB> variable_regex
+# A field matching variable_regex is excluded when the setting equals disabled_value.
+# A missing setting never excludes anything, except for the specials where an absent setting
+# genuinely means the feature is unconfigured (@gppwm/@gps/@sensor).
+# Lines starting with # are ignored.
+Cruise control	cruiseControlEnabled	false	^cc_
+Boost control	isBoostControlEnabled	false	(?i)(boost|^openLoopPart$|^luaOpenLoopAdd$|^isPlantValid$|^isBelowClosedLoopThreshold$|^isNotClosedLoop$|^isZeroRpm$)
+Launch control	launchControlEnabled	false	(^launch|^isPreLaunchCondition$|^isLaunchCondition$|^isSwitchActivated$|^isClutchActivated$|^isClutchUpActivated$|^isBrakePedalActivated$|^isValidInputPin$|^isTpsActivated$|^isRpmLaunchLocked$|^(activateSwitchCondition|previousLaunchCondition|retardThresholdRpm|rpmLaunchCondition|rpmLaunchLockedRpm|rpmPreLaunchCondition|speedCondition|tpsCondition|tps_launch_engaged|m_launchCorrectionsEndRpm|prevLaunchActivatePinRpmLockState|launchActivatePinRpmLockState|launchActivatePinState)$)
+Anti-lag (ALS)	antiLagEnabled	false	(?i)^(als|isals|timingals|fuelals|antilag|isantilag)
+VVL control	vvlControlEnabled	false	(?i)vvl
+Torque reduction / flat shift	torqueReductionEnabled	false	^(isTorqueReductionTriggerPinValid|torqueReductionTriggerPinState|isFlatShiftConditionSatisfied|prevIsFlatShiftConditionSatisfied|isTimeConditionSatisfied|isRpmConditionSatisfied|isAppConditionSatisfied|isBelowTemperatureThreshold)$|^trqRed
+Fan 1	enableFan1	false	^fan1
+Fan 2	enableFan2	false	^fan2
+Water pump 1	enableWaterPump	false	^waterPump(?!2)
+Water pump 2	enableWaterPump2	false	^waterPump2
+Alternator control	isAlternatorControlEnabled	false	^alternator
+ETB 2	etbFunctions2	None	^etb2
+Staged injection	enableStagedInjection	false	(Stage2|STG2|stage2|StageTwo|fuelPulseSecondary|fuelDutySecondary)
+Logic output 1	logicOutputs1_enable	false	^logicOutput1$
+Logic output 2	logicOutputs2_enable	false	^logicOutput2$
+Logic output 3	logicOutputs3_enable	false	^logicOutput3$
+Logic output 4	logicOutputs4_enable	false	^logicOutput4$
+Logic output 5	logicOutputs5_enable	false	^logicOutput5$
+Logic output 6	logicOutputs6_enable	false	^logicOutput6$
+Logic output 7	logicOutputs7_enable	false	^logicOutput7$
+Logic output 8	logicOutputs8_enable	false	^logicOutput8$
+Logic output 9	logicOutputs9_enable	false	^logicOutput9$
+Logic output 10	logicOutputs10_enable	false	^logicOutput10$
+Bit builder 1	bitBuilders1_enable	false	^bitBuilder1$
+Bit builder 2	bitBuilders2_enable	false	^bitBuilder2$
+Bit builder 3	bitBuilders3_enable	false	^bitBuilder3$
+Bit builder 4	bitBuilders4_enable	false	^bitBuilder4$
+Bit builder 5	bitBuilders5_enable	false	^bitBuilder5$
+Bit builder 6	bitBuilders6_enable	false	^bitBuilder6$
+Bit builder 7	bitBuilders7_enable	false	^bitBuilder7$
+Bit builder 8	bitBuilders8_enable	false	^bitBuilder8$
+VR threshold 1	vrThreshold1_enabled	false	^vr1Tresh
+LTFT	ltft_enabled	false	(?i)ltft
+Nitrous	nitrousControlEnabled	false	^isNitrous
+# bench voltage-dip self-test (monitoring only, but its channels are meaningless when the monitor is off)
+Dip monitor	enableActuatorDipMonitor	false	^(coilDip|injDip|fuelPumpDip)
+# external digital knock input (channels are zero unless the digital knock input is enabled)
+External knock (digital)	enableExternalKnockDigital	false	^m_digitalKnockCount
+# EGT channels: only when an AEM EGT kit, MAX31855 input or EcuMaster EGT is configured
+EGT	@egt	-	^egt[1-8]$
+# generic frequency/duty-cycle sensors: only when an input pin is assigned
+FreqDC sensor 1	freqDCSensorInputPin1	NONE	^freqDCSensor1
+FreqDC sensor 2	freqDCSensorInputPin2	NONE	^freqDCSensor2
+FreqDC sensor 3	freqDCSensorInputPin3	NONE	^freqDCSensor3
+FreqDC sensor 4	freqDCSensorInputPin4	NONE	^freqDCSensor4
+FreqDC sensor 5	freqDCSensorInputPin5	NONE	^freqDCSensor5
+FreqDC sensor 6	freqDCSensorInputPin6	NONE	^freqDCSensor6
+FreqDC sensor 7	freqDCSensorInputPin7	NONE	^freqDCSensor7
+FreqDC sensor 8	freqDCSensorInputPin8	NONE	^freqDCSensor8
+# fuel tank trip meters: only when the tank has a size set
+Fuel tank 1 trip	fuelTankSize1	0	^fuelTank1Trip
+Fuel tank 2 trip	fuelTankSize2	0	^fuelTank2Trip
+Fuel tank 3 trip	fuelTankSize3	0	^fuelTank3Trip
+# func1..func10: reserved channels that no firmware code writes
+Unused reserved channel	@always	-	^func([1-9]|10)$
+# performance timing module (1/8 & 1/4 mile, launch milestones, accelerometer tilt/peak)
+Performance timing	enablePerformanceTiming	false	^performance
+# assisted ETB auto-tuning (tuning aid, not engine data)
+Assisted ETB tuning	assistedEtbTuningEnabled	false	^assistedEtb
+# CAN button box toggles (only a CAN button box, or the bench test, sets them)
+CAN button box	canButtonBoxEnabled	false	^(canButtonToggle|canButtons)
+# CAN match diagnostics: lastCanFrame* is only captured inside processCanMatch, which returns early unless CAN matching is on
+CAN match diagnostics	canMatchEnabled	false	^(lastCanFrameId|lastCanFrameData[0-7]|lastCanFrameDlc|lastCanMatchedRow|lastCanMatchedKeycode|lastCanMatchedFunctionId|canMatches)$
+# CANchecked MCE18 digital/analog frames
+CANchecked digital	canCheckedDigitalEnable	false	^CAN_CHECKED_D
+CANchecked analog	canCheckedAnalogEnable	false	^CAN_CHECKED_A
+# CAN virtual analog inputs: each is unused while its CAN ID is 0
+CAN analog input 1	canAnalogInputs1_id	0	^canAnalogInputs1$
+CAN analog input 2	canAnalogInputs2_id	0	^canAnalogInputs2$
+CAN analog input 3	canAnalogInputs3_id	0	^canAnalogInputs3$
+CAN analog input 4	canAnalogInputs4_id	0	^canAnalogInputs4$
+CAN analog input 5	canAnalogInputs5_id	0	^canAnalogInputs5$
+CAN analog input 6	canAnalogInputs6_id	0	^canAnalogInputs6$
+CAN analog input 7	canAnalogInputs7_id	0	^canAnalogInputs7$
+CAN analog input 8	canAnalogInputs8_id	0	^canAnalogInputs8$
+# CAN table blending: only the bench test writes these (no CAN producer)
+CAN table blending	@always	-	^can_blend_
+# CAN remote-call state: its producer is commented out in the firmware
+CAN remote call	@always	-	^can_call_
+# CAN keyboard input: only the bench test writes these
+CAN keyboard	@always	-	^CANBUS_KB_
+# TunerStudio sensor-calibration stream, only meaningful while a calibration wizard runs
+TS sensor calibration	@always	-	^(calibrationValue|calibrationValue2|calibrationMode)$
+# ASC (BMW E46 stability control) reduction: only decoded on the BMW E46 CAN dash profile
+ASC reduction	canNbcType	None	^ascReduction$
+# check-engine-light conditions, when every CEL check is switched off
+Check engine light	@cel	-	^cel_
+# VSS acceleration channel: no firmware code writes it
+VSS acceleration	@always	-	^VssAcceleration$
+# accelerometer channels: no SPI IMU, no analog accel input and no BMW CAN IMU
+Accelerometer	@accel	-	^(accelerationLat|accelerationLon|accelerationVert|rawAnalogAccel[XYZ]|gyroYaw)$
+# analog clutch pedal: only when a hardware channel is assigned to it
+Analog clutch pedal	clutchPositionSensor_hwChannel	None	^(clutchPosition|rawClutchPosition)$
+# GPPWM outputs: a channel is unused while no output pin is assigned to it
+GPPWM output 1	@gppwm1	-	^(gppwmOutput_|gppwmOutput|gppwmXAxis|gppwmYAxis|gppwmSwitch)1$
+GPPWM output 2	@gppwm2	-	^(gppwmOutput_|gppwmOutput|gppwmXAxis|gppwmYAxis|gppwmSwitch)2$
+GPPWM output 3	@gppwm3	-	^(gppwmOutput_|gppwmOutput|gppwmXAxis|gppwmYAxis|gppwmSwitch)3$
+GPPWM output 4	@gppwm4	-	^(gppwmOutput_|gppwmOutput|gppwmXAxis|gppwmYAxis|gppwmSwitch)4$
+# GPS: only when a serial port runs GPS NMEA or the traction VSS source is GPS
+GPS	@gps	-	^gps_
+# Hella OPS+T oil / fuel sensors: only when their input pin is assigned
+Hella OPS+T oil	hellaOpsTPin	NONE	^hellaOpsTDiagnostics$
+Hella OPS+T fuel	hellaOpsTFuelPin	NONE	^hellaOpsTFuelDiagnostics$
+# Honda K-line protocol: only when the Honda K feature is enabled
+Honda K	hondaK	false	(?i)^hondak
+# GDI high-pressure fuel pump: only when at least one cam-driven HPFP is configured
+HPFP	@hpfp	-	^(m_requested_pump|fuel_requested_percent|fuel_requested_percent_pi|noValve|angleAboveMin|isHpfpActive|HpfpValveState|m_pressureTarget_kPa|hpfp_p_control_percent|hpfp_i_control_percent|nextLobe|di_nextStart|HpfdActivationPhase|HpfdDeactivationPhase)$
+# Sensor presence. @sensor:settings;CAN targets - the sensor is unused when no input pin/ADC
+# channel is assigned and no canSensorInputsN_sensor override targets it. The legacy field
+# tps2ADC is the TPS1 *secondary* ADC (see console/status_loop.cpp), so it follows TPS1 secondary.
+TPS1 secondary input	@sensor:tps1_2AdcChannel|curveSensors2_hwChannel;TPS1 secondary	-	^(tps2ADC|tpsSecondaryADC|rawTps1Secondary|tps1Split)$
+TPS1 primary input	@sensor:tps1_1AdcChannel|curveSensors1_hwChannel;TPS1|TPS1 primary	-	^(tpsADC|rawTps1Primary)$
+TPS2 sensor	@sensor:tps2_1AdcChannel|tps2_2AdcChannel|curveSensors3_hwChannel|curveSensors4_hwChannel;TPS2|TPS2 primary|TPS2 secondary	-	^(TPS2Value|isTps2Error|tps2Split|tps12Split|rawTps2Primary|rawTps2Secondary)$
+MAP sensor	@sensor:map_sensor_hwChannel|curveSensors7_hwChannel;MAP|MAP 2	-	^(MAPValue|mapFast|instantMAPValue|mapPerCylinder[0-9]+)$
+# Barometric pressure is never excluded: TMB always uses the on-board LPS2x (fixed pins, not written to the MSQ),
+# so the sensor gate cannot see it.
+Throttle pedal	@sensor:throttlePedalPositionAdcChannel|throttlePedalPositionSecondAdcChannel|curveSensors5_hwChannel|curveSensors6_hwChannel;Accelerator pedal|Accelerator pedal primary|Accelerator pedal secondary	-	^(throttlePedalPosition|isPedalError|accPedalSplit|accPedalUnfiltered|pedalToTpsIndex)$
+MAF sensor	@sensor:mafAdcChannel|maf2AdcChannel|frequencyMafChannel;MAF|MAF 2	-	^(rawMaf|rawMaf2|mafMeasured|mafMeasured2|MAFValueSmoothed|isMafValid|isMafAveraging|mafPerCylinder[0-9]+|frequencyMafMeasured|currentMafCorrection|tunedMafCorrection|maf_airflow|maf_airmass|mafAirmass|mafLoad|mafmapAirmassSplit|mafmapBlendPercentage|MAFMAPMAXAirmassACTIVE_MAF|MAFMAPMAXAirmassACTIVE_MAP)$
+Pre-throttle MAP sensor	@sensor:map_sensorpre_hwChannel	-	^(MAPPREValue|rawMapPre|mapPreFast|rawMapPreFast|isMapPreValid|isMapPreAveraging|mapPrePerCylinder[0-9]+)$
+Oil pressure sensor	@sensor:oilPressure_hwChannel|oilPressureSwitch;Oil pressure	-	^(oilPressure|rawOilPressure|isOilPressureError)$
+Low fuel pressure sensor	@sensor:lowPressureFuel_hwChannel;Fuel pressure low	-	^(lowFuelPressure|rawLowFuelPressure)$
+High fuel pressure sensor	@sensor:highPressureFuel_hwChannel;Fuel pressure high	-	^(highFuelPressure|rawHighFuelPressure)$
+High fuel pressure sensor 2	@sensor:highPressureFuel2_hwChannel;Fuel pressure high2	-	^(highFuelPressure2|rawHighFuelPressure2)$
+Oil temperature sensor	@sensor:oilTempSensor_adcChannel;Oil temperature	-	^(oilTemp|rawOilTemperature)$
+Fuel temperature sensor	@sensor:fuelTempSensor_adcChannel;Fuel temperature	-	^fuelTemp$
+Ambient temperature sensor	@sensor:ambientTempSensor_adcChannel;Ambient Temperature	-	^(ambientTemp|rawAmbientTemp)$
+Flex fuel sensor	@flex	-	^(flexPercent|rawFlexFreq|isFlexError)$
+Compressor discharge pressure	@sensor:compressorDischargePressureChannel;Compressor discharge pressure	-	^compressorDischargePressure$
+Compressor discharge temperature	@sensor:compressorDischargeTemperature_adcChannel;Compressor discharge temperature	-	^compressorDischargeTemp$
+Coolant pressure sensor	@sensor:coolantPressure_hwChannel;Coolant pressure	-	^(coolantPressure|rawCoolantPressure)$
+Aux temperature 1	@sensor:auxTempSensor1_adcChannel;Aux temp 1	-	^(auxTemp1|rawAuxTemp1)$
+Aux temperature 2	@sensor:auxTempSensor2_adcChannel;Aux temp 2	-	^(auxTemp2|rawAuxTemp2)$
+Aux linear 1	@sensor:auxLinear1_hwChannel;Aux linear 1	-	^(auxLinear1|rawAuxLinear1)$
+Aux linear 2	@sensor:auxLinear2_hwChannel;Aux linear 2	-	^(auxLinear2|rawAuxLinear2)$
+Aux linear 3	@sensor:auxLinear3_hwChannel;Aux linear 3	-	^(auxLinear3|rawAuxLinear3)$
+Aux linear 4	@sensor:auxLinear4_hwChannel;Aux linear 4	-	^(auxLinear4|rawAuxLinear4)$
+Turbocharger speed	@sensor:turboSpeedSensorInputPin;Turbocharger speed	-	^turboSpeed$
+Wideband channels 3-8 (CAN, all off)	enableAemXSeries	false	^(lambdaValue[3-8]|RealLambdaValue[3-8]|AFRValue[3-8]|RealAFRValue[3-8]|rawAfr[3-8]|wb[3-8].*)$
+CAN wideband channel 3 (own enable)	canWbo3Enabled	Disabled	^(lambdaValue3|RealLambdaValue3|AFRValue3|RealAFRValue3|rawAfr3|wb3.*)$
+CAN wideband channel 4 (own enable)	canWbo4Enabled	Disabled	^(lambdaValue4|RealLambdaValue4|AFRValue4|RealAFRValue4|rawAfr4|wb4.*)$
+CAN wideband channel 5 (own enable)	canWbo5Enabled	Disabled	^(lambdaValue5|RealLambdaValue5|AFRValue5|RealAFRValue5|rawAfr5|wb5.*)$
+CAN wideband channel 6 (own enable)	canWbo6Enabled	Disabled	^(lambdaValue6|RealLambdaValue6|AFRValue6|RealAFRValue6|rawAfr6|wb6.*)$
+CAN wideband channel 7 (own enable)	canWbo7Enabled	Disabled	^(lambdaValue7|RealLambdaValue7|AFRValue7|RealAFRValue7|rawAfr7|wb7.*)$
+CAN wideband channel 8 (own enable)	canWbo8Enabled	Disabled	^(lambdaValue8|RealLambdaValue8|AFRValue8|RealAFRValue8|rawAfr8|wb8.*)$
+# rawAfr is analog WB raw voltage: exclude when CAN WB is defined for the channel and no analog WB is defined.
+raw AFR 1 (CAN WB, no analog)	@rawAfrNoAnalog:1	-	^rawAfr$
+raw AFR 2 (CAN WB, no analog)	@rawAfrNoAnalog:2	-	^rawAfr2$
+raw AFR 3 (CAN WB, no analog)	@rawAfrNoAnalog:3	-	^rawAfr3$
+raw AFR 4 (CAN WB, no analog)	@rawAfrNoAnalog:4	-	^rawAfr4$
+raw AFR 5 (CAN WB, no analog)	@rawAfrNoAnalog:5	-	^rawAfr5$
+raw AFR 6 (CAN WB, no analog)	@rawAfrNoAnalog:6	-	^rawAfr6$
+raw AFR 7 (CAN WB, no analog)	@rawAfrNoAnalog:7	-	^rawAfr7$
+raw AFR 8 (CAN WB, no analog)	@rawAfrNoAnalog:8	-	^rawAfr8$
+# User tables, user curves and user counters: excluded unless enabled in the tune.
+User table 1 (not enabled)	userTable1Enabled	false	^userTable(XAxis|YAxis|Output)1$
+User table 2 (not enabled)	userTable2Enabled	false	^userTable(XAxis|YAxis|Output)2$
+User table 3 (not enabled)	userTable3Enabled	false	^userTable(XAxis|YAxis|Output)3$
+User table 4 (not enabled)	userTable4Enabled	false	^userTable(XAxis|YAxis|Output)4$
+User table 5 (not enabled)	userTable5Enabled	false	^userTable(XAxis|YAxis|Output)5$
+User table 6 (not enabled)	userTable6Enabled	false	^userTable(XAxis|YAxis|Output)6$
+User table 7 (not enabled)	userTable7Enabled	false	^userTable(XAxis|YAxis|Output)7$
+User table 8 (not enabled)	userTable8Enabled	false	^userTable(XAxis|YAxis|Output)8$
+User curve 1 (not enabled)	userCurve1Enabled	false	^userCurve(XAxis|Output)1$
+User curve 2 (not enabled)	userCurve2Enabled	false	^userCurve(XAxis|Output)2$
+User curve 3 (not enabled)	userCurve3Enabled	false	^userCurve(XAxis|Output)3$
+User curve 4 (not enabled)	userCurve4Enabled	false	^userCurve(XAxis|Output)4$
+User curve 5 (not enabled)	userCurve5Enabled	false	^userCurve(XAxis|Output)5$
+User curve 6 (not enabled)	userCurve6Enabled	false	^userCurve(XAxis|Output)6$
+User curve 7 (not enabled)	userCurve7Enabled	false	^userCurve(XAxis|Output)7$
+User curve 8 (not enabled)	userCurve8Enabled	false	^userCurve(XAxis|Output)8$
+User counter 1 (no pin assigned)	@usercounter1	-	^userCounterValue1$
+User counter 2 (no pin assigned)	@usercounter2	-	^userCounterValue2$
+User counter 3 (no pin assigned)	@usercounter3	-	^userCounterValue3$
+User counter 4 (no pin assigned)	@usercounter4	-	^userCounterValue4$
+# Transmission / TCU: excluded unless a transmission or gear controller mode is set in the tune.
+Transmission / TCU (not configured)	@tcu	-	^(tcu_[A-Za-z_]+\d*|trans(?!ition)[A-Za-z0-9_]+|transmissionIdleUpState)$
+# Board and software features: excluded unless the user ticks the matching box in the plugin.
+MEGA_EPIC expander channels (not fitted)	@feature:mega_epic	-	(?i)^mega_epic
+Lua channels (no Lua script in use)	@feature:lua	-	^[Ll]ua
+# Vehicle speed and wheel speeds: excluded when no VSS / CAN VSS, or no traction control / CAN wheel speeds.
+Vehicle speed sensor (not configured)	@vss	-	^(rawVss|VssAcceleration|vssEdgeCounter|vehicleSpeedKph)$
+Wheel speed and wheel slip (not configured)	@wheelspeed	-	^(wheelspeed[A-Za-z]+|wheelSlipRatio[A-Za-z0-9]*|vehicleSpeedKph[1-4]|vehicleSpeedKph(Front|Rear)Avg)$
+Vehicle speed references (no VSS or wheel speeds)	@speedrefs	-	^(tracSpeedLeftRightREF|tracSpeedFrontRearREF)$
+# EVAP purge and its gate conditions: excluded when the purge is not enabled.
+EVAP purge (not enabled)	evapPurgeEnabled	false	^evap
+# Aux speed inputs, CAN wheel speeds and clutch switches: excluded when the input is not assigned.
+Aux speed 1 (no input pin)	@sensor:auxSpeedSensorInputPin1	-	^auxSpeed1$
+Aux speed 2 (no input pin)	@sensor:auxSpeedSensorInputPin2	-	^auxSpeed2$
+Aux speed 3 (no input pin)	@sensor:auxSpeedSensorInputPin3	-	^auxSpeed3$
+Aux speed 4 (no input pin)	@sensor:auxSpeedSensorInputPin4	-	^auxSpeed4$
+CAN VSS front left (not enabled)	canVssFLEnabled	false	^canVSSFrontLeft$
+CAN VSS front right (not enabled)	canVssFREnabled	false	^canVSSFrontRight$
+CAN VSS rear left (not enabled)	canVssRLEnabled	false	^canVSSRearLeft$
+CAN VSS rear right (not enabled)	canVssRREnabled	false	^canVSSRearRight$
+Clutch up switch (no pin)	@sensor:clutchUpPin	-	^clutchUpState$
+Clutch down switch (no pin)	@sensor:clutchDownPin	-	^clutchDownState$
+# Wastegate: excluded unless a DC wastegate is on an ETB output or a position sensor is assigned.
+Wastegate (not configured)	@wastegate	-	^(rawWastegatePosition|wastegatePositionSensor|wastegateDcStatus_[A-Za-z]+)$
+# VE blend: excluded when that blend mode is off.
+VE blend 1 (blend mode off)	veBlend1BlendMode	false	^veBlend[A-Za-z]+1$
+VE blend 2 (blend mode off)	veBlend2BlendMode	false	^veBlend[A-Za-z]+2$
+# Traction control: excluded when traction control is off.
+Traction control (not enabled)	tractionControlEnabled	false	^(tractionAdvanceDrop|tractionControlSparkSkip|etb[12]tcEtbDrop)$
+# Fuel level/tank channels and trip counters: excluded when no fuel level sensor is assigned.
+Fuel level (no fuel level sensor)	@sensor:fuelLevelSensor	-	^(fuelTankLevel|rawFuelLevel|rawFuelTankLevel|fuelTank[1-3]Trip[ABC])$
+# Knock: software knock detection off and no external knock input assigned.
+Knock detection (software knock off)	enableSoftwareKnock	false	^(m_knockLevel|m_knockCyl[0-9]+|m_knockRetard|m_knockThreshold|m_maximumRetard|m_knockFrequencyStart|m_knockFrequencyStep|m_knockFuelTrimMultiplier)$
+External knock counts (no knock input)	@sensor:knockChannel1Pin|knockChannel2Pin	-	^m_digitalKnockCount[0-9]+$
+# Load cell 1: excluded when no ADC channel is assigned.
+Load cell 1 (no ADC channel)	@sensor:load_cell1_adcChannel	-	^(rawLoadCell1|load_cell1_(below_min|middle|above_max))$
+# Load cell 2: excluded when no ADC channel is assigned.
+Load cell 2 (no ADC channel)	@sensor:load_cell2_adcChannel	-	^(rawLoadCell2|load_cell2_(below_min|middle|above_max))$
+# Load cell 3: excluded when no ADC channel is assigned.
+Load cell 3 (no ADC channel)	@sensor:load_cell3_adcChannel	-	^(rawLoadCell3|load_cell3_(below_min|middle|above_max))$
+# Misfire detection: its per-cylinder RPM and misfire channels are only published while it runs.
+Misfire detection (off)	misfireDetectionEnabled	disabled	^(misfire|cylinderRpm)
+# Onboard (SPI) wideband controller.
+Onboard wideband (off)	enableOnboardWideband	false	(?i)^obwb
+# Pit speed limiter.
+Pit limiter (off)	enablePitLimiter	false	^pit_limiter_
+# SENT input channel 0. The three channels are only updated by the SENT decoder.
+SENT input (no pin)	sentInputPins1	NONE	^(value0|value1|errorRate)$
+# SST (speed sensor) inputs.
+SST input 1 (no ADC channel)	@sensor:sst1AdcChannel	-	^(rawSst1Volts|sst1Fault)$
+SST input 2 (no ADC channel)	@sensor:sst2AdcChannel	-	^(rawSst2Volts|sst2Fault)$
+# Steering angle comes from an analog channel, a CAN override or the BMW E90 IMU.
+Steering (not configured)	@steering	-	^(steeringAngle|steeringSpeed|rawSteeringAngle)$
+# Internal gear detector internals: only published while the built-in detector runs.
+Gear detector internals (off)	disableInternalGearDetector	Enabled	^(speedToRpmRatio|clutchSlipRatio|gear_up_rpm|gear_down_rpm)$
+Detected gear (no source)	@gear	-	^detectedGear$
+# Virtual outputs 1-16 are only written by Lua or the bench test.
+Virtual outputs (no Lua)	@feature:lua	-	^VIRTUAL_OUTPUT_
+# Math channels: excluded while their function is None.
+Math channel 1 (no function)	@math1	-	^mathOutputs1$
+Math channel 2 (no function)	@math2	-	^mathOutputs2$
+Math channel 3 (no function)	@math3	-	^mathOutputs3$
+Math channel 4 (no function)	@math4	-	^mathOutputs4$
+Math channel 5 (no function)	@math5	-	^mathOutputs5$
+Math channel 6 (no function)	@math6	-	^mathOutputs6$
+Math channel 7 (no function)	@math7	-	^mathOutputs7$
+Math channel 8 (no function)	@math8	-	^mathOutputs8$
+# Logic-output cut flags: set only inside the logic-output module.
+Logic output cut flags (all off)	@nologicoutputs	-	^(logicOutputIgnCut|logicOutputFuelCut|logicOutputRpmLimit)$
+# Random fuel/ignition inputs: only applied while their switch input pin is assigned.
+Random fuel 1 (no pin)	randomFuelMultiplier1Pin	NONE	^randomFuelMultiplier1$
+Random fuel 2 (no pin)	randomFuelMultiplier2Pin	NONE	^randomFuelMultiplier2$
+Random fuel 3 (no pin)	randomFuelMultiplier3Pin	NONE	^randomFuelMultiplier3$
+Random fuel 4 (no pin)	randomFuelMultiplier4Pin	NONE	^randomFuelMultiplier4$
+Random ignition 1 (no pin)	randomIgnitionAdder1Pin	NONE	^randomIgnitionAdder1$
+Random ignition 2 (no pin)	randomIgnitionAdder2Pin	NONE	^randomIgnitionAdder2$
+Random ignition 3 (no pin)	randomIgnitionAdder3Pin	NONE	^randomIgnitionAdder3$
+Random ignition 4 (no pin)	randomIgnitionAdder4Pin	NONE	^randomIgnitionAdder4$
+# Analog multi-switches: each needs an ADC channel.
+Analog multi-switch 1 (no ADC channel)	analogMultiSwitches1_channel_hwChannel	None	^(analogMultiSwitchPosition1|analogMultiSwitchVoltage1)$
+Analog multi-switch 2 (no ADC channel)	analogMultiSwitches2_channel_hwChannel	None	^(analogMultiSwitchPosition2|analogMultiSwitchVoltage2)$
+Analog multi-switch 3 (no ADC channel)	analogMultiSwitches3_channel_hwChannel	None	^(analogMultiSwitchPosition3|analogMultiSwitchVoltage3)$
+Analog multi-switch 4 (no ADC channel)	analogMultiSwitches4_channel_hwChannel	None	^(analogMultiSwitchPosition4|analogMultiSwitchVoltage4)$
+# Lua auxiliary analog inputs: raw channels only update when an ADC channel is assigned.
+Aux analog input 1 (no ADC channel)	@sensor:auxAnalogInputs1	-	^(rawAnalogInput1|rawAuxAnalog1)$
+Aux analog input 2 (no ADC channel)	@sensor:auxAnalogInputs2	-	^(rawAnalogInput2|rawAuxAnalog2)$
+Aux analog input 3 (no ADC channel)	@sensor:auxAnalogInputs3	-	^(rawAnalogInput3|rawAuxAnalog3)$
+Aux analog input 4 (no ADC channel)	@sensor:auxAnalogInputs4	-	^(rawAnalogInput4|rawAuxAnalog4)$
+Aux analog input 5 (no ADC channel)	@sensor:auxAnalogInputs5	-	^(rawAnalogInput5|rawAuxAnalog5)$
+Aux analog input 6 (no ADC channel)	@sensor:auxAnalogInputs6	-	^(rawAnalogInput6|rawAuxAnalog6)$
+Aux analog input 7 (no ADC channel)	@sensor:auxAnalogInputs7	-	^(rawAnalogInput7|rawAuxAnalog7)$
+Aux analog input 8 (no ADC channel)	@sensor:auxAnalogInputs8	-	^(rawAnalogInput8|rawAuxAnalog8)$
+# Timing-edge capture: each input needs a capture pin.
+Timing edge 1 (no pin)	timingEdgeCaptureInputPin1	NONE	^timingEdge1
+Timing edge 2 (no pin)	timingEdgeCaptureInputPin2	NONE	^timingEdge2
+Timing edge 3 (no pin)	timingEdgeCaptureInputPin3	NONE	^timingEdge3
+Timing edge 4 (no pin)	timingEdgeCaptureInputPin4	NONE	^timingEdge4
+# General-purpose RPM limit switch inputs.
+General purpose RPM limit 1 (no pin)	genPurposeRpmLimit1Pin	NONE	^genPurposeRpmLimit1Active$
+General purpose RPM limit 2 (no pin)	genPurposeRpmLimit2Pin	NONE	^genPurposeRpmLimit2Active$
+General purpose RPM limit 3 (no pin)	genPurposeRpmLimit3Pin	NONE	^genPurposeRpmLimit3Active$
+# Harley ACR and lower wastegate solenoid outputs.
+Harley ACR (no pin)	@pin:acrPin	-	^(acrActive|acrEngineMovedRecently)$
+Lower wastegate (no pin)	@pin:lowerWastegatePin	-	^lwgDutyPct$
+# Ignition blend tables: excluded when that blend mode is off.
+Ignition blend 1 (blend mode off)	ignBlend1BlendMode	false	^ignBlend[A-Za-z]+1$
+Ignition blend 2 (blend mode off)	ignBlend2BlendMode	false	^ignBlend[A-Za-z]+2$
+# Target AFR blend table: excluded when its blend mode is off.
+Target AFR blend 1 (blend mode off)	AFRBlend1BlendMode	false	^(targetAfrBlend[A-Za-z]+1|afrTableSwitch1Active)$
+# Raw baro voltage is only meaningful for an analog baro sensor; digital LPS2x has no raw analog voltage.
+Raw baro voltage (digital baro)	@baroDigital	-	^rawBaroVoltage$
+# Time-based corrections and their speed-limit switch inputs.
+Time-based corrections (off)	time_based_corrections	false	^time_based_
+Time-based driving speed limit (no pin)	timebasedDrivingSpeedLimitPin	NONE	^tm_bsd_driving_spd_limit_active$
+Time-based driven speed limit (no pin)	timebasedDrivenSpeedLimitPin	NONE	^tm_bsd_driven_spd_limit_active$
+# Rotational idle and its rotational rev limiter.
+Rotational idle (off)	rotIdleEnabled	false	^(rot_idle_|rot_rev_)
+# Boost spool curve.
+Boost spool curve (off)	useSpooledCurve	false	^spooledLevel$
+# MC33810 spark-duration channels: only produced by an MC33810 ignition driver.
+MC33810 ignition (not fitted)	@mc33810	-	^sparkDuration[0-9]+$
+# Power valve servo: needs its ETB function or position sensor.
+Power valve (not configured)	@powervalve	-	^(powerValvePosition|powerValveTarget)$
+# Idle valve hardware. DC idle channels only exist for an H-bridge configured as Idle Valve.
+DC idle valve (not configured)	@dcidle	-	^(dcIdleTarget|dcIdleDutyCycle|dcIdleFaultCode|dcIdlePositionStatus[A-Za-z0-9_]*)$
+Idle position sensor (no ADC channel)	@sensor:idlePositionChannel	-	^(rawIdlePositionSensor|idlePositionSensor)$
+# O2 heater output.
+O2 heater (no heater pin)	@o2heater	-	^heaterControlEnabled$
+# Starter control and start/stop button inputs.
+Starter control (no pin)	@pin:starterControlPin	-	^starterState$
+Starter relay disable (no pin)	@pin:starterRelayDisablePin	-	^starterRelayDisable$
+Start/stop button (no pin)	@pin:startStopButtonPin	-	^(startStopState|startStopPhysicalState)$
+# Long-term idle trim.
+LTIT (off)	ltitEnabled	false	^(ltit|emaError)
+# MAP-based VVT sync channels: only decoded by the "Sync by MAP" cam mode.
+MAP VVT (not configured)	@mapvvt	-	^(mapVvt_|temp_mapVvt_index|isMapCamSync)
+# Input shaft speed sensor (TCU/gearbox).
+Input shaft speed (no sensor)	@sensor:tcuInputSpeedSensorPin;Input shaft speed	-	^ISSValue$
+# Stepper idle valve (any drive mode).
+Stepper idle (not used)	@stepperidle	-	^idleStepperTargetPosition$
+# SD card logging / SD-card status: excluded when SD card logging is disabled.
+# Deliberately does NOT match speed-density fields (sdAirmass/sdLoad/sd_tCharge*/sdTcharge_coff/sdAirMassInOneCylinder).
+SD card logging (disabled)	isSdCardEnabled	false	^(sd_(present|logging_internal|msd|active_wr|active_rd|formating|error|airflow|log_file_index)|sd(LogTriggerActive|WritePending|WriteCount|WriteErrors|CardError|CardKBytesFree|BlockReads|BlockWrites|BlockFailures|LastBlockOpMs|FsFailures|MountAttempts|MountFailures|ConnectAttempts|ConnectFailures|ProbeStage|ConnectMark)|needSDBurn|lastSdWriteDuration|bootSdWriteId|writingSdNow|bootedFromSdTune|ltftSDSavePending)$
+# Trip counters: excluded when trip/odometer logging is not taking place to SD card.
+Trip counters (SD logging disabled)	isSdCardEnabled	false	^(fuelTank[1-3]Trip[ABC]|tripFuelConsumedGrams[ABC]|tripDistanceMeters[ABC])$
+# Long-storage counters: no dedicated MSQ enable; they are persisted to SD card, so exclude when SD logging is disabled.
+Long storage counters (SD logging disabled)	isSdCardEnabled	false	^(rpmBandSeconds|loadBandSeconds)[0-9]+$|^(totalFuelConsumedGrams|totalDistanceMeters|totalEngineSeconds|longStorageWriteCount|longStorageWriteErrors)$
+# Short-term fuel trim (STFT): excluded when closed-loop fuel correction is disabled.
+STFT (disabled)	fuelClosedLoopCorrectionEnabled	false	^(stft[A-Za-z0-9_]+|STFT)
+# Main relay output: excluded only when the main relay output pin is explicitly unassigned.
+Main relay (no output)	@pinpresent:mainRelayPin	-	^(shuttingDownMainRelay|secToMainRelayOff|isBenchTest|hasIgnitionVoltage|mainRelayState|delayedShutoffRequested|cltKeepAlive|pinKeepAlive)$

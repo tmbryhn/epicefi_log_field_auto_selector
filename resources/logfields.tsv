@@ -1,0 +1,2491 @@
+sd_present	SD: Present
+sd_logging_internal	SD: Logging
+triggerScopeReady	triggerScopeReady
+antilagTriggered	antilagTriggered
+isO2HeaterOn	isO2HeaterOn
+checkEngine	checkEngine
+needFlashBurn	needFlashBurn
+sd_msd	SD: MSD
+toothLogReady	Tooth Logger Ready
+isTpsError	Error: TPS
+isCltError	Error: CLT
+isMapError	Error: MAP
+isIatError	Error: IAT
+isTriggerError	Error: Trigger
+hasCriticalError	Error: Active
+isWarnNow	Warning: Active
+isPedalError	isPedalError
+isFlexError	Error: Flex
+launchTriggered	launchTriggered
+isTps2Error	isTps2Error
+injectorFault	injectorFault
+ignitionFault	ignitionFault
+isUsbConnected	isUsbConnected
+dfcoActive	dfcoActive
+sd_active_wr	SD card writing
+sd_active_rd	SD card reading
+isMapValid	MAP valid
+triggerPageRefreshFlag	triggerPageRefreshFlag
+hasFaultReportFile	hasFaultReportFile
+isAnalogFailure	Sensors supply fai
+sdLogTriggerActive	SD: log trigger active
+sd_formating	SD: format in progress
+RPMValue	RPM
+rpmAcceleration	RPM acceleration
+speedToRpmRatio	Gearbox Ratio
+internalMcuTemperature	ECU: CPU Temperature
+internalVref	internalVref
+cpuUsagePercent	cpuUsagePercent
+coolant	CLT
+intake	IAT
+auxTemp1	auxTemp1
+auxTemp2	auxTemp2
+TPSValue	TPS
+throttlePedalPosition	Throttle pedal position
+DriverThrottleIntent	DriverThrottleIntent
+tpsADC	tpsADC
+tps2ADC	tps2ADC
+rawMaf	rawMaf
+rawFrequencyMaf	rawFrequencyMaf
+mafMeasured	MAF
+frequencyMafMeasured	frequencyMafMeasured
+MAFValueSmoothed	maf model value
+MAPValue	MAP
+baroPressure	baroPressure
+lambdaValue	Lambda
+VBatt	VBatt
+VBattAvg	vbatavg
+VBattSmoothed	VBatt smoothed
+oilPressure	Oil Pressure
+hellaOpsTDiagnostics	Hella OPS+T Diagnostics
+vvtPositionB1I	VVT: bank 1 intake
+actualLastInjection	Fuel: Last inj pulse width
+actualLastInjectionRatio	Fuel: Last inj pulse growth
+stopEngineCode	stopEngineCode
+injectorDutyCycle	Fuel: injector duty cycle
+injectionOffset	Fuel: Injection timing SOI
+fuelPulsePrimary	Fuel pulse primary
+fuelPulseSecondary	Fuel pulse secondary
+fuelDutyPrimary	Fuel duty primary
+fuelDutySecondary	Fuel duty secondary
+injectionStage2Percent	Stage 2 fuel percent
+wallFuelAmount	Fuel: wall amount
+wallFuelCorrectionValue	Fuel: wall correction
+wallFuelMinCommandAdded	Fuel: wall min command added
+revolutionCounterSinceStart	revolutionCounterSinceStart
+canReadCounter	CAN: Rx
+tpsAccelFuel	Fuel: TPS AE add fuel ms
+currentIgnitionMode	Ignition: Mode
+currentInjectionMode	Fuel: Injection mode
+coilDutyCycle	Ignition: coil duty cycle
+etb1DutyCycle	ETB: Duty
+dcIdleTarget	DC idle valve commanded position
+dcIdleDutyCycle	DC idle valve H-bridge duty
+dcIdleFaultCode	DC idle valve local fault code
+fuelTankLevel	Fuel level
+totalFuelConsumption	Fuel: Total consumed
+fuelFlowRate	Fuel: Flow rate
+fuelFlowRateSmoothed	Fuel Flow Rate Smoothed
+TPS2Value	TPS2
+tuneCrc16	Tune CRC16
+veValue	Fuel: VE
+seconds	Uptime
+engineMode	Engine Mode
+firmwareVersion	firmware
+rawIdlePositionSensor	rawIdlePositionSensor
+rawWastegatePosition	rawWastegatePosition
+accelerationLat	Accel: Lateral
+accelerationLon	Accel: Longitudinal
+detectedGear	Detected Gear
+gear_up_rpm	Predicted RPM after upshift
+gear_down_rpm	Predicted RPM after downshift
+maxTriggerReentrant	maxTriggerReentrant
+rawLowFuelPressure	rawLowFuelPressure
+rawHighFuelPressure	rawHighFuelPressure
+rawHighFuelPressure2	rawHighFuelPressure2
+lowFuelPressure	Fuel pressure (low)
+flexPercent	Flex Ethanol %
+wastegatePositionSensor	Wastegate position sensor
+highFuelPressure	Fuel pressure (high)
+highFuelPressure2	Fuel Pressure High (Bank 2)
+calibrationValue	calibrationValue
+calibrationMode	calibrationMode
+idleStepperTargetPosition	Idle: Stepper target position
+totalTriggerErrorCounter	Trigger Error Counter
+orderingErrorCounter	orderingErrorCounter
+warningCounter	Warning: counter
+lastErrorCode	Warning: last
+recentErrorCode1	Warning code 1
+recentErrorCode2	Warning code 2
+recentErrorCode3	Warning code 3
+recentErrorCode4	Warning code 4
+recentErrorCode5	Warning code 5
+recentErrorCode6	Warning code 6
+recentErrorCode7	Warning code 7
+recentErrorCode8	Warning code 8
+egt1	EGT 1
+egt2	EGT 2
+egt3	EGT 3
+egt4	EGT 4
+egt5	EGT 5
+egt6	EGT 6
+egt7	EGT 7
+egt8	EGT 8
+rawTps1Primary	rawTps1Primary
+rawSst1Volts	rawSst1Volts
+rawSst2Volts	rawSst2Volts
+sst1Fault	SST1: Fault
+sst2Fault	SST2: Fault
+rawClt	rawClt
+rawIat	rawIat
+rawOilPressure	rawOilPressure
+rawAcPressure	rawAcPressure
+rawFuelLevel	rawFuelLevel
+rawLoadCell1	rawLoadCell1
+rawLoadCell2	rawLoadCell2
+rawLoadCell3	rawLoadCell3
+rawPpsPrimary	rawPpsPrimary
+rawPpsSecondary	rawPpsSecondary
+rawRawPpsPrimary	rawRawPpsPrimary
+rawRawPpsSecondary	rawRawPpsSecondary
+idlePositionSensor	Idle: Position sensor
+AFRValue	Air/Fuel Ratio
+AFRValue2	Air/Fuel Ratio 2
+RealAFRValue	Smoothed Air/Fuel Ratio
+RealAFRValue2	Smoothed Air/Fuel Ratio 2
+VssAcceleration	Vss Accel
+lambdaValue2	Lambda 2
+vvtPositionB1E	VVT: bank 1 exhaust
+vvtPositionB2I	VVT: bank 2 intake
+vvtPositionB2E	VVT: bank 2 exhaust
+rawTps1Secondary	rawTps1Secondary
+rawTps2Primary	rawTps2Primary
+rawTps2Secondary	rawTps2Secondary
+accelerationVert	Accel: Vertical
+gyroYaw	Gyro: Yaw rate
+vvtTargets1	vvtTargets 1
+vvtTargets2	vvtTargets 2
+vvtTargets3	vvtTargets 3
+vvtTargets4	vvtTargets 4
+turboSpeed	Turbocharger Speed
+ignitionAdvanceCyl1	Ign: Timing Cyl 1
+ignitionAdvanceCyl2	Ign: Timing Cyl 2
+ignitionAdvanceCyl3	Ign: Timing Cyl 3
+ignitionAdvanceCyl4	Ign: Timing Cyl 4
+ignitionAdvanceCyl5	Ign: Timing Cyl 5
+ignitionAdvanceCyl6	Ign: Timing Cyl 6
+ignitionAdvanceCyl7	Ign: Timing Cyl 7
+ignitionAdvanceCyl8	Ign: Timing Cyl 8
+ignitionAdvanceCyl9	Ign: Timing Cyl 9
+ignitionAdvanceCyl10	Ign: Timing Cyl 10
+ignitionAdvanceCyl11	Ign: Timing Cyl 11
+ignitionAdvanceCyl12	Ign: Timing Cyl 12
+ascReduction	ASC: Reduction
+alsEtbAddValue	alsEtbAddValue
+totalSparkCut	totalSparkCut
+tps1Split	tps1Split
+tps2Split	tps2Split
+tps12Split	tps12Split
+accPedalSplit	accPedalSplit
+accPedalUnfiltered	accPedalUnfiltered
+sparkCutReason	Ign: Cut Code
+fuelCutReason	Fuel: Cut Code
+mafEstimate	Air: Flow estimate
+instantRpm	sync: instant RPM
+rawMap	rawMap
+rawBaroVoltage	Raw baro pressure sensor voltage
+rawMapFast	rawMapFast
+rawMapPreFast	rawMapPreFast
+rawMafFast	rawMafFast
+rawAfr	rawAfr
+rawFuelTankLevel	Raw: Fuel level
+calibrationValue2	calibrationValue2
+luaInvocationCounter	Lua: Tick counter
+luaLastCycleDuration	Lua: Last tick duration
+vssEdgeCounter	vssEdgeCounter
+issEdgeCounter	issEdgeCounter
+auxLinear1	Aux linear #1
+auxLinear2	Aux linear #2
+auxLinear3	Aux linear #3
+auxLinear4	Aux linear #4
+fallbackMap	fallbackMap
+effectiveMap	Effective MAP
+instantMAPValue	Instant MAP
+maxLockedDuration	maxLockedDuration
+canWriteOk	CAN: Tx OK
+canWriteNotOk	CAN: Tx err
+canBusLoad	CAN: Bus load
+triggerPrimaryFall	triggerPrimaryFall
+triggerPrimaryRise	triggerPrimaryRise
+triggerSecondaryFall	triggerSecondaryFall
+triggerSecondaryRise	triggerSecondaryRise
+starterState	starterState
+starterRelayDisable	starterRelayDisable
+multiSparkCounter	Ign: Multispark count
+extiOverflowCount	extiOverflowCount
+alternatorStatus_pTerm	alternatorStatus_pTerm
+alternatorStatus_iTerm	alternatorStatus_iTerm
+alternatorStatus_dTerm	alternatorStatus_dTerm
+alternatorStatus_output	alternatorStatus_output
+alternatorStatus_error	alternatorStatus_error
+alternatorStatus_resetCounter	alternatorStatus_resetCounter
+idleStatus_pTerm	idleStatus_pTerm
+idleStatus_iTerm	idleStatus_iTerm
+idleStatus_dTerm	idleStatus_dTerm
+idleStatus_output	idleStatus_output
+idleStatus_error	idleStatus_error
+idleStatus_resetCounter	idleStatus_resetCounter
+etbStatus_pTerm	etbStatus_pTerm
+etbStatus_iTerm	etbStatus_iTerm
+etbStatus_dTerm	etbStatus_dTerm
+etbStatus_output	etbStatus_output
+etbStatus_error	etbStatus_error
+etbStatus_resetCounter	etbStatus_resetCounter
+boostStatus_pTerm	boostStatus_pTerm
+boostStatus_iTerm	boostStatus_iTerm
+boostStatus_dTerm	boostStatus_dTerm
+boostStatus_output	boostStatus_output
+boostStatus_error	boostStatus_error
+boostStatus_resetCounter	boostStatus_resetCounter
+wastegateDcStatus_pTerm	wastegateDcStatus_pTerm
+wastegateDcStatus_iTerm	wastegateDcStatus_iTerm
+wastegateDcStatus_dTerm	wastegateDcStatus_dTerm
+wastegateDcStatus_output	wastegateDcStatus_output
+wastegateDcStatus_error	wastegateDcStatus_error
+wastegateDcStatus_resetCounter	wastegateDcStatus_resetCounter
+dcIdlePositionStatus_pTerm	dcIdlePositionStatus_pTerm
+dcIdlePositionStatus_iTerm	dcIdlePositionStatus_iTerm
+dcIdlePositionStatus_dTerm	dcIdlePositionStatus_dTerm
+dcIdlePositionStatus_output	dcIdlePositionStatus_output
+dcIdlePositionStatus_error	dcIdlePositionStatus_error
+dcIdlePositionStatus_resetCounter	dcIdlePositionStatus_resetCounter
+vvtStatus1_pTerm	vvtStatus1_pTerm
+vvtStatus1_iTerm	vvtStatus1_iTerm
+vvtStatus1_dTerm	vvtStatus1_dTerm
+vvtStatus1_output	vvtStatus1_output
+vvtStatus1_error	vvtStatus1_error
+vvtStatus1_resetCounter	vvtStatus1_resetCounter
+vvtStatus2_pTerm	vvtStatus2_pTerm
+vvtStatus2_iTerm	vvtStatus2_iTerm
+vvtStatus2_dTerm	vvtStatus2_dTerm
+vvtStatus2_output	vvtStatus2_output
+vvtStatus2_error	vvtStatus2_error
+vvtStatus2_resetCounter	vvtStatus2_resetCounter
+vvtStatus3_pTerm	vvtStatus3_pTerm
+vvtStatus3_iTerm	vvtStatus3_iTerm
+vvtStatus3_dTerm	vvtStatus3_dTerm
+vvtStatus3_output	vvtStatus3_output
+vvtStatus3_error	vvtStatus3_error
+vvtStatus3_resetCounter	vvtStatus3_resetCounter
+vvtStatus4_pTerm	vvtStatus4_pTerm
+vvtStatus4_iTerm	vvtStatus4_iTerm
+vvtStatus4_dTerm	vvtStatus4_dTerm
+vvtStatus4_output	vvtStatus4_output
+vvtStatus4_error	vvtStatus4_error
+vvtStatus4_resetCounter	vvtStatus4_resetCounter
+auxSpeed1	Aux speed 1
+auxSpeed2	Aux speed 2
+ISSValue	TCU: Input Shaft Speed
+rawAnalogInput1	rawAnalogInput 1
+rawAnalogInput2	rawAnalogInput 2
+rawAnalogInput3	rawAnalogInput 3
+rawAnalogInput4	rawAnalogInput 4
+rawAnalogInput5	rawAnalogInput 5
+rawAnalogInput6	rawAnalogInput 6
+rawAnalogInput7	rawAnalogInput 7
+rawAnalogInput8	rawAnalogInput 8
+gppwmOutput1	GPPWM Output 1
+gppwmOutput2	GPPWM Output 2
+gppwmOutput3	GPPWM Output 3
+gppwmOutput4	GPPWM Output 4
+gppwmXAxis1	gppwmXAxis 1
+gppwmXAxis2	gppwmXAxis 2
+gppwmXAxis3	gppwmXAxis 3
+gppwmXAxis4	gppwmXAxis 4
+gppwmYAxis1	gppwmYAxis 1
+gppwmYAxis2	gppwmYAxis 2
+gppwmYAxis3	gppwmYAxis 3
+gppwmYAxis4	gppwmYAxis 4
+gppwmOutput_1	gppwmOutput_1
+gppwmOutput_2	gppwmOutput_2
+gppwmOutput_3	gppwmOutput_3
+gppwmOutput_4	gppwmOutput_4
+rawBattery	rawBattery
+ignBlendParameter1	ignBlendParameter 1
+ignBlendParameter2	ignBlendParameter 2
+ignBlendBias1	ignBlendBias 1
+ignBlendBias2	ignBlendBias 2
+ignBlendOutput1	ignBlendOutput 1
+ignBlendOutput2	ignBlendOutput 2
+ignBlendYAxis1	ignBlendYAxis 1
+ignBlendYAxis2	ignBlendYAxis 2
+veBlendParameter1	veBlendParameter 1
+veBlendParameter2	veBlendParameter 2
+veBlendBias1	veBlendBias 1
+veBlendBias2	veBlendBias 2
+veBlendOutput1	veBlendOutput 1
+veBlendOutput2	veBlendOutput 2
+veBlendYAxis1	veBlendYAxis 1
+veBlendYAxis2	veBlendYAxis 2
+boostOpenLoopBlendParameter1	boostOpenLoopBlendParameter 1
+boostOpenLoopBlendBias1	boostOpenLoopBlendBias 1
+boostOpenLoopBlendOutput1	boostOpenLoopBlendOutput 1
+boostOpenLoopBlendYAxis1	boostOpenLoopBlendYAxis 1
+boostClosedLoopBlendParameter1	boostClosedLoopBlendParameter 1
+boostClosedLoopBlendBias1	boostClosedLoopBlendBias 1
+boostClosedLoopBlendOutput1	boostClosedLoopBlendOutput 1
+boostClosedLoopBlendYAxis1	boostClosedLoopBlendYAxis 1
+targetAfrBlendParameter1	targetAfrBlendParameter 1
+targetAfrBlendBias1	targetAfrBlendBias 1
+targetAfrBlendOutput1	targetAfrBlendOutput 1
+targetAfrBlendYAxis1	targetAfrBlendYAxis 1
+coilState1	coilSt1
+coilState2	coilSt2
+coilState3	coilSt3
+coilState4	coilSt4
+coilState5	coilSt5
+coilState6	coilSt6
+coilState7	coilSt7
+coilState8	coilSt8
+coilState9	coilSt9
+coilState10	coilSt10
+coilState11	coilSt11
+coilState12	coilSt12
+injectorState1	injSt1
+injectorState2	injSt2
+injectorState3	injSt3
+injectorState4	injSt4
+injectorState5	injSt5
+injectorState6	injSt6
+injectorState7	injSt7
+injectorState8	injSt8
+injectorState9	injSt9
+injectorState10	injSt10
+injectorState11	injSt11
+injectorState12	injSt12
+triggerChannel1	triggerChannel1
+triggerChannel2	triggerChannel2
+vvtChannel1	bank 1 intake cam input
+vvtChannel2	bank 1 exhaust cam input
+vvtChannel3	bank 2 intake cam input
+vvtChannel4	bank 2 exhaust cam input
+isMapPreValid	MAPPRE from sensor seems valid
+outputRequestPeriod	outputRequestPeriod
+mapFast	mapFast
+luaGauges1	Lua: Gauge 1
+luaGauges2	Lua: Gauge 2
+luaGauges3	Lua: Gauge 3
+luaGauges4	Lua: Gauge 4
+luaGauges5	Lua: Gauge 5
+luaGauges6	Lua: Gauge 6
+luaGauges7	Lua: Gauge 7
+luaGauges8	Lua: Gauge 8
+rawMaf2	rawMaf2
+mafMeasured2	MAF #2
+schedulingUsedCount	schedulingUsedCount
+vehicleSpeedKph	Vehicle Speed
+Gego	Gego
+testBenchIter	testBenchIter
+oilTemp	oilTemp
+fuelTemp	fuelTemp
+ambientTemp	ambientTemp
+compressorDischargeTemp	compressorDischargeTemp
+compressorDischargePressure	compressorDischargePressure
+throttleInletPressure	throttleInletPressure
+ignitionOnTime	ignitionOnTime
+engineRunTime	engineRunTime
+distanceTraveled	distanceTraveled
+afrGasolineScale	Air/Fuel Ratio (Gas Scale)
+afr2GasolineScale	Air/Fuel Ratio 2 (Gas Scale)
+wheelSlipRatio	wheelSlipRatio
+can0A5Frequency	CAN 0x0A5 frequency
+actualLastInjectionStage2	Fuel: Last inj pulse width stg 2
+actualLastInjectionRatioStage2	Fuel: Last inj pulse growth stg 2
+injectorDutyCycleStage2	Fuel: injector duty cycle stage 2
+rawFlexFreq	rawFlexFreq
+canReWidebandCmdStatus	canReWidebandCmdStatus
+deviceUid	deviceUid
+mc33810spiErrorCounter	mc33810spiErrorCounter
+injectionPrimingCounter	injectionPrimingCounter
+acPressure	A/C pressure
+emapKpa	Exhaust back pressure
+rawEmap	rawEmap
+clutchPosition	Analog clutch pedal position
+rawClutchPosition	rawClutchPosition
+rawAuxAnalog1	rawAuxAnalog1
+rawAuxAnalog2	rawAuxAnalog2
+rawAuxAnalog3	rawAuxAnalog3
+rawAuxAnalog4	rawAuxAnalog4
+fastAdcErrorCount	ECU: Fast ADC errors
+slowAdcErrorCount	ECU: Slow ADC errors
+rawAuxTemp1	rawAuxTemp1
+rawAuxTemp2	rawAuxTemp2
+rawAmbientTemp	rawAmbientTemp
+rtcUnixEpochTime	rtcUnixEpochTime
+sparkCutReasonBlinker	sparkCutReasonBlinker
+fuelCutReasonBlinker	fuelCutReasonBlinker
+throttlePressureRatio	throttlePressureRatio
+throttleEffectiveAreaOpening	throttleEffectiveAreaOpening
+sd_error	sd_error
+fastAdcOverrunCount	ECU: Fast ADC overruns
+slowAdcOverrunCount	ECU: Slow ADC overruns
+fastAdcLastError	ECU: Fast ADC error type
+fastAdcPeriod	ECU: Fast ADC period
+fastAdcConversionCount	ECU: Fast ADC conversions
+canReWidebandVersion	canReWidebandVersion
+canReWidebandFwDay	canReWidebandFwDay
+canReWidebandFwMon	canReWidebandFwMon
+canReWidebandFwYear	canReWidebandFwYear
+transitionEventCode	transitionEventCode
+transitionEventsCounter	transitionEventsCounter
+mapPerCylinder1	map cyl 1
+mapPerCylinder2	map cyl 2
+mapPerCylinder3	map cyl 3
+mapPerCylinder4	map cyl 4
+mapPerCylinder5	map cyl 5
+mapPerCylinder6	map cyl 6
+mapPerCylinder7	map cyl 7
+mapPerCylinder8	map cyl 8
+mapPerCylinder9	map cyl 9
+mapPerCylinder10	map cyl 10
+mapPerCylinder11	map cyl 11
+mapPerCylinder12	map cyl 12
+logicOutput1	logicOut 1
+logicOutput2	logicOut 2
+logicOutput3	logicOut 3
+logicOutput4	logicOut 4
+logicOutput5	logicOut 5
+logicOutput6	logicOut 6
+logicOutput7	logicOut 7
+logicOutput8	logicOut 8
+logicOutput9	logicOut 9
+logicOutput10	logicOut 10
+userTableXAxis1	us_tbl_X 1
+userTableXAxis2	us_tbl_X 2
+userTableXAxis3	us_tbl_X 3
+userTableXAxis4	us_tbl_X 4
+userTableXAxis5	us_tbl_X 5
+userTableXAxis6	us_tbl_X 6
+userTableXAxis7	us_tbl_X 7
+userTableXAxis8	us_tbl_X 8
+userTableYAxis1	us_tbl_Y 1
+userTableYAxis2	us_tbl_Y 2
+userTableYAxis3	us_tbl_Y 3
+userTableYAxis4	us_tbl_Y 4
+userTableYAxis5	us_tbl_Y 5
+userTableYAxis6	us_tbl_Y 6
+userTableYAxis7	us_tbl_Y 7
+userTableYAxis8	us_tbl_Y 8
+userTableOutput1	us_tbl_Out 1
+userTableOutput2	us_tbl_Out 2
+userTableOutput3	us_tbl_Out 3
+userTableOutput4	us_tbl_Out 4
+userTableOutput5	us_tbl_Out 5
+userTableOutput6	us_tbl_Out 6
+userTableOutput7	us_tbl_Out 7
+userTableOutput8	us_tbl_Out 8
+userCurveXAxis1	us_crv_X 1
+userCurveXAxis2	us_crv_X 2
+userCurveXAxis3	us_crv_X 3
+userCurveXAxis4	us_crv_X 4
+userCurveXAxis5	us_crv_X 5
+userCurveXAxis6	us_crv_X 6
+userCurveXAxis7	us_crv_X 7
+userCurveXAxis8	us_crv_X 8
+userCurveOutput1	us_crv_Out 1
+userCurveOutput2	us_crv_Out 2
+userCurveOutput3	us_crv_Out 3
+userCurveOutput4	us_crv_Out 4
+userCurveOutput5	us_crv_Out 5
+userCurveOutput6	us_crv_Out 6
+userCurveOutput7	us_crv_Out 7
+userCurveOutput8	us_crv_Out 8
+userCounterValue1	us_cnt_Val 1
+userCounterValue2	us_cnt_Val 2
+userCounterValue3	us_cnt_Val 3
+userCounterValue4	us_cnt_Val 4
+mathOutputs1	mathOut 1
+mathOutputs2	mathOut 2
+mathOutputs3	mathOut 3
+mathOutputs4	mathOut 4
+mathOutputs5	mathOut 5
+mathOutputs6	mathOut 6
+mathOutputs7	mathOut 7
+mathOutputs8	mathOut 8
+ignBlendTableValue1	ignBlendTableValue 1
+ignBlendTableValue2	ignBlendTableValue 2
+veBlendTableValue1	veBlendTableValue 1
+veBlendTableValue2	veBlendTableValue 2
+boostOpenLoopBlendTableValue1	boostOpenLoopBlendTableValue 1
+boostClosedLoopBlendTableValue1	boostClosedLoopBlendTableValue 1
+targetAfrBlendTableValue1	targetAfrBlendTableValue 1
+vehicleSpeedKph1	Wheel Speed FL
+vehicleSpeedKph2	Wheel Speed FR
+vehicleSpeedKph3	Wheel Speed RL
+vehicleSpeedKph4	Wheel Speed RR
+vehicleSpeedKphFrontAvg	Wheel Speed Front AVG
+vehicleSpeedKphRearAvg	Wheel Speed Rear AVG
+tracSpeedLeftRightREF	LeftRightSpeedRef
+tracSpeedFrontRearREF	FrontRearSpeedRef
+instantMAFValue	Instant MAF
+rawOilTemperature	rawOilTemperature
+rawAuxAnalog5	rawAuxAnalog5
+rawAuxAnalog6	rawAuxAnalog6
+rawAuxAnalog7	rawAuxAnalog7
+rawAuxAnalog8	rawAuxAnalog8
+pedalToTpsIndex	pedalToTpsIndex
+globalAFRTrim	Global target AFR trim
+lastCanButtonSeen	lastCanButtonSeen
+lastCanButtonFoundIdx	lastCanButtonFoundIdx
+engine	Engine
+tunedVeValue	Fuel: Tuned VE
+tpsSecondaryADC	tpsSecondaryADC
+actualLastInjPreSmallPw	Actual Injection before Small PW
+sparkDwellClamp	Spark Dwell Clamp
+tunedMafCorrection	tunedMafCorrection
+firmwareSignatureHash	hash
+rawAuxLinear1	rawAuxLinear1
+rawAuxLinear2	rawAuxLinear2
+rawAuxLinear3	rawAuxLinear3
+rawAuxLinear4	rawAuxLinear4
+auxSpeed3	Aux speed 3
+auxSpeed4	Aux speed 4
+canButtonToggle14	canButtonToggle14
+veTableSwitch1Active	veTableSwitch1Active
+veTableSwitch2Active	veTableSwitch2Active
+ignTableSwitch1Active	ignTableSwitch1Active
+ignTableSwitch2Active	ignTableSwitch2Active
+afrTableSwitch1Active	afrTableSwitch1Active
+olBoostTableSwitch1Active	olBoostTableSwitch1Active
+clBoostTableSwitch1Active	clBoostTableSwitch1Active
+stftDeadBand	stftDeadBand
+isRunningBench	isRunningBench
+ready	running
+crank	cranking
+startw	ASE
+warmup	WUE
+tpsaccaen	ACCEL_TPS
+tpsaccden	DECEL_TPS
+mapaccaen	ACCEL_MAP
+mapaccden	DECEL_MAP
+isMapPreAveraging	isMapPreAveraging
+watchDogBuddy	Flip FLop
+shuttingDownMainRelay	mainRelayShutdownTimer
+isMapPredictionActive	isMapPredictionActive
+floodClearActive	floodClearActive
+phaseGuess	phaseGuess
+guessPhaseLocked	guessPhaseLocked
+MAFMAPMAXAirmassACTIVE_MAP	MAFMAPMAXAirmassACTIVE_MAP
+guessPhaseRun	guessPhaseRun
+MAFMAPMAXAirmassACTIVE_MAF	MAFMAPMAXAirmassACTIVE_MAF
+hondak_batLightIsOn	hondak_batLightIsOn
+cel_batv	cel_batv
+cel_map	cel_map
+cel_iat	cel_iat
+wheelSlipRatioLeftRightFRONT	wheelSlipRatioLeftRightFRONT
+wheelSlipRatioLeftRightREAR	wheelSlipRatioLeftRightREAR
+wheelSlipRatioLeftRightREF	wheelSlipRatioLeftRightREF
+wheelSlipRatioFrontRear	wheelSlipRatioFrontRear
+wheelSlipRatioFrontRearX100	wheelSlipRatioFrontRearX100
+canBoxTracTrim	canBoxTracTrim
+actualLastInjSTG2PreSmallPw	actualLastInjSTG2PreSmallPw
+canButtons18	canButtons18
+canButtons916	canButtons916
+afrError	afr Error %
+canButtonToggle1	canButtonToggle1
+canButtonToggle2	canButtonToggle2
+canButtonToggle3	canButtonToggle3
+canButtonToggle4	canButtonToggle4
+canButtonToggle5	canButtonToggle5
+canButtonToggle6	canButtonToggle6
+canButtonToggle7	canButtonToggle7
+canButtonToggle8	canButtonToggle8
+isMafValid	MAF from sensor seems valid
+canButtonToggle9	canButtonToggle9
+SparkLatencyCorrection	SparkLatencyCorrection
+wheelspeedFLerror	wheelspeedFLerror
+wheelspeedFRerror	wheelspeedFRerror
+wheelspeedRLerror	wheelspeedRLerror
+wheelspeedRRerror	wheelspeedRRerror
+wheelspeedFrontAvgError	wheelspeedFrontAvgError
+wheelspeedRearAvgError	wheelspeedRearAvgError
+wheelspeedAvgError	wheelspeedAvgError
+tracDisabled	Off by CAN toggle 6 or switch
+stage1InjSmallPwActive	stage1InjSmallPwActive
+stage2InjSmallPwActive	stage2InjSmallPwActive
+isMafAveraging	isMafAveraging
+cel_afr	cel_afr
+cel_clt	cel_clt
+can_blend_ve_1_toggle	can_blend_ve_1_toggle
+can_blend_ve_2_toggle	can_blend_ve_2_toggle
+can_blend_ign_1_toggle	can_blend_ign_1_toggle
+can_blend_ign_2_toggle	can_blend_ign_2_toggle
+can_blend_afr_1_toggle	can_blend_afr_1_toggle
+can_blend_clboost_1_toggle	can_blend_clboost_1_toggle
+can_blend_olboost_1_toggle	can_blend_olboost_1_toggle
+canButtonToggle10	canButtonToggle10
+canButtonToggle11	canButtonToggle11
+canButtonToggle12	canButtonToggle12
+canButtonToggle13	canButtonToggle13
+baroHasPressure	baroHasPressure
+baroHasNoPressure	baroHasNoPressure
+baroHasError	baroHasError
+dtTuneCurCycle	dtTuneCurCycle
+dtTuneInjModeOverride	dtTuneInjModeOverride
+baroCounts	baroCounts
+mafmapBlendPercentage	mafmapBlendPercentage
+mafmapAirmassSplit	mafmapAirmassSplit
+runningAirmass	runningAirmass
+tunedMassAirflow	tunedMassAirflow
+dwellAccuracyRatio	dwellAccuracyRatio
+mafPerCylinder1	maf cyl 1
+mafPerCylinder2	maf cyl 2
+mafPerCylinder3	maf cyl 3
+mafPerCylinder4	maf cyl 4
+mafPerCylinder5	maf cyl 5
+mafPerCylinder6	maf cyl 6
+mafPerCylinder7	maf cyl 7
+mafPerCylinder8	maf cyl 8
+mafPerCylinder9	maf cyl 9
+mafPerCylinder10	maf cyl 10
+mafPerCylinder11	maf cyl 11
+mafPerCylinder12	maf cyl 12
+pOut1	pOut 1
+pOut2	pOut 2
+pOut3	pOut 3
+pOut4	pOut 4
+pOut5	pOut 5
+pOut6	pOut 6
+pOut7	pOut 7
+pOut8	pOut 8
+pOut9	pOut 9
+pOut10	pOut 10
+pOut11	pOut 11
+pOut12	pOut 12
+pOut13	pOut 13
+pOut14	pOut 14
+pOut15	pOut 15
+pOut16	pOut 16
+pOut17	pOut 17
+pOut18	pOut 18
+pOut19	pOut 19
+pOut20	pOut 20
+pOut21	pOut 21
+pOut22	pOut 22
+pOut23	pOut 23
+pOut24	pOut 24
+pOut25	pOut 25
+pOut26	pOut 26
+pOut27	pOut 27
+pOut28	pOut 28
+pOut29	pOut 29
+pOut30	pOut 30
+pOut31	pOut 31
+pOut32	pOut 32
+pOut33	pOut 33
+pOut34	pOut 34
+pOut35	pOut 35
+pOut36	pOut 36
+pOut37	pOut 37
+pOut38	pOut 38
+pOut39	pOut 39
+pOut40	pOut 40
+pOut41	pOut 41
+pOut42	pOut 42
+pOut43	pOut 43
+pOut44	pOut 44
+pOut45	pOut 45
+pOut46	pOut 46
+pOut47	pOut 47
+pOut48	pOut 48
+pOut49	pOut 49
+pOut50	pOut 50
+pOut51	pOut 51
+pOut52	pOut 52
+pOut53	pOut 53
+pOut54	pOut 54
+pOut55	pOut 55
+pOut56	pOut 56
+pOut57	pOut 57
+pOut58	pOut 58
+pOut59	pOut 59
+pOut60	pOut 60
+pOut61	pOut 61
+pOut62	pOut 62
+pOut63	pOut 63
+pOut64	pOut 64
+pOut65	pOut 65
+pOut66	pOut 66
+pOut67	pOut 67
+pOut68	pOut 68
+pOut69	pOut 69
+pOut70	pOut 70
+pOut71	pOut 71
+pOut72	pOut 72
+pOut73	pOut 73
+pOut74	pOut 74
+pOut75	pOut 75
+pOut76	pOut 76
+pOut77	pOut 77
+pOut78	pOut 78
+pOut79	pOut 79
+pOut80	pOut 80
+MAPPREValue	MAPPREValue
+rawMapPre	rawMapPre
+instantMAPPREValue	Instant MAPPRE
+mapPreFast	mapPreFast
+mapPrePerCylinder1	mappre cyl 1
+mapPrePerCylinder2	mappre cyl 2
+mapPrePerCylinder3	mappre cyl 3
+mapPrePerCylinder4	mappre cyl 4
+mapPrePerCylinder5	mappre cyl 5
+mapPrePerCylinder6	mappre cyl 6
+mapPrePerCylinder7	mappre cyl 7
+mapPrePerCylinder8	mappre cyl 8
+mapPrePerCylinder9	mappre cyl 9
+mapPrePerCylinder10	mappre cyl 10
+mapPrePerCylinder11	mappre cyl 11
+mapPrePerCylinder12	mappre cyl 12
+tmf_cd	tmf_cd
+tmf_deltap	tmf_deltap
+tmf_pratio	tmf_pratio
+tmf_airflow	tmf_airflow
+tmf_sd_tmf_airmass_split	tmf_sd_tmf_airmass_split
+tmf_sd_engineload_split	tmf_sd_engineload_split
+tmf_engineload	tmf_engineload
+tmf_maxairflow	tmf_maxairflow
+tmf_tbarea	tmf_tbarea
+tmf_rho	tmf_rho
+tmf_tmfarea	tmf_tmfarea
+tmf_maf_tmf_airmass_split	tmf_maf_tmf_airmass_split
+tmf_maf_engineload_split	tmf_maf_engineload_split
+storedInitialBaroPressure	storedInitialBaroPressure
+maf_airflow	maf_airflow
+maf_airmass	maf_airmass
+sd_airflow	sd_airflow
+fuelAlgorithm	fuelAlgorithm
+RealLambdaValue1	RealLambdaValue1
+RealLambdaValue2	RealLambdaValue2
+rawAfr2	rawAfr2
+secToMainRelayOff	secToMainRelayOff
+ignitions1	ignitions 1
+ignitions2	ignitions 2
+ignitions3	ignitions 3
+ignitions4	ignitions 4
+ignitions5	ignitions 5
+ignitions6	ignitions 6
+ignitions7	ignitions 7
+ignitions8	ignitions 8
+ignitions9	ignitions 9
+ignitions10	ignitions 10
+ignitions11	ignitions 11
+ignitions12	ignitions 12
+injections1	injections 1
+injections2	injections 2
+injections3	injections 3
+injections4	injections 4
+injections5	injections 5
+injections6	injections 6
+injections7	injections 7
+injections8	injections 8
+injections9	injections 9
+injections10	injections 10
+injections11	injections 11
+injections12	injections 12
+usbBytesOut	usbBytesOut
+usbBytesIn	usbBytesIn
+usbBytesOutPerSec	usbBytesOutPerSec
+usbBytesInPerSec	usbBytesInPerSec
+rawVss	rawVss
+boostOpenLoopYAxisValue	boostOpenLoopYAxisValue
+boostClosedLoopYAxisValue	boostClosedLoopYAxisValue
+totalFuelCut	totalFuelCut
+spooledLevel	spooledLevel
+predTimerResetCnt	predTimerResetCnt
+aeEngageCnt	aeEngageCnt
+mapPredEventOver	mapPredEventOver
+etbResetCnt	etbResetCnt
+est_temp_charge_k	est_temp_charge_k
+est_temp_charge_c	est_temp_charge_c
+getAirmassImpl_temp_c	getAirmassImpl_temp_c
+can_var_get_counter	can_var_get_counter
+can_call_counter	can_call_counter
+can_call_counter_dlc_ok	can_call_counter_dlc_ok
+can_call_last_arg	can_call_last_arg
+can_call_last_func_id	can_call_last_func_id
+can_call_last_src_id	can_call_last_src_id
+can_call_last_ret	can_call_last_ret
+can_call_last_ok	can_call_last_ok
+can_call_found_func	can_call_found_func
+ltft_live_burn_count	ltft_live_burn_count
+phaseGuessAttemptCount	phaseGuessAttemptCount
+totalPhaseGuessAttempts	totalPhaseGuessAttempts
+hondaK_len	hondaK_len
+hondaK_buf1	hondaK_buf 1
+hondaK_buf2	hondaK_buf 2
+hondaK_buf3	hondaK_buf 3
+hondaK_buf4	hondaK_buf 4
+hondaK_buf5	hondaK_buf 5
+hondaK_buf6	hondaK_buf 6
+hondaK_buf7	hondaK_buf 7
+hondaK_buf8	hondaK_buf 8
+hondaK_buf9	hondaK_buf 9
+hondaK_buf10	hondaK_buf 10
+hondaK_buf11	hondaK_buf 11
+hondaK_buf12	hondaK_buf 12
+hondaK_buf13	hondaK_buf 13
+hondaK_buf14	hondaK_buf 14
+hondaK_buf15	hondaK_buf 15
+hondaK_buf16	hondaK_buf 16
+hondaK_low	hondaK_low
+hondaK_sendcrc	hondaK_sendcrc
+cel_error_codes_count	cel_error_codes_count
+cel_tps	cel_tps
+cel_engine_not_running	cel_engine_not_running
+cel_engine_started	cel_engine_started
+cel_trigger_error	cel_trigger_error
+cel_error_codes	cel_error_codes
+cel_oil_temp	cel_oil_temp
+cel_oil_pressure	cel_oil_pressure
+cel_fuel_pressure	cel_fuel_pressure
+cel_maf	cel_maf
+cel_any_cut	cel_any_cut
+cel_fuel_pump_prime	cel_fuel_pump_prime
+cel_iat2	cel_iat2
+m_shiftLightFlashState	m_shiftLightFlashState
+transmissionIdleUpState	Transmission idle up active
+isMapAveraging	isMapAveraging
+canButtonToggle15	canButtonToggle15
+canButtonToggle16	canButtonToggle16
+ltitTableInitialized	LTIT table loaded
+ltitLearningPending	LTIT learning pending
+ltitSavePending	LTIT save pending
+u_bit791_21	u_bit791_21
+u_bit791_22	u_bit791_22
+u_bit791_23	u_bit791_23
+u_bit791_24	u_bit791_24
+u_bit791_25	u_bit791_25
+u_bit791_26	u_bit791_26
+u_bit791_27	u_bit791_27
+u_bit791_28	u_bit791_28
+u_bit791_29	u_bit791_29
+tps_launch_engaged	tps_launch_engaged
+cel_shiftlight	cel_shiftlight
+u_bit791_32	u_bit791_32
+MEGA_EPIC_1_A0	MEGA_EPIC_1_A0
+MEGA_EPIC_1_A1	MEGA_EPIC_1_A1
+MEGA_EPIC_1_A2	MEGA_EPIC_1_A2
+MEGA_EPIC_1_A3	MEGA_EPIC_1_A3
+MEGA_EPIC_1_A4	MEGA_EPIC_1_A4
+MEGA_EPIC_1_A5	MEGA_EPIC_1_A5
+MEGA_EPIC_1_A6	MEGA_EPIC_1_A6
+MEGA_EPIC_1_A7	MEGA_EPIC_1_A7
+MEGA_EPIC_1_A8	MEGA_EPIC_1_A8
+MEGA_EPIC_1_A9	MEGA_EPIC_1_A9
+MEGA_EPIC_1_A10	MEGA_EPIC_1_A10
+MEGA_EPIC_1_A11	MEGA_EPIC_1_A11
+MEGA_EPIC_1_A12	MEGA_EPIC_1_A12
+MEGA_EPIC_1_A13	MEGA_EPIC_1_A13
+MEGA_EPIC_1_A14	MEGA_EPIC_1_A14
+MEGA_EPIC_1_A15	MEGA_EPIC_1_A15
+MEGA_EPIC_1_D22_D37	MEGA_EPIC_1_D22_D37
+MEGA_EPIC_1_D22	MEGA_EPIC_1_D22
+MEGA_EPIC_1_D23	MEGA_EPIC_1_D23
+MEGA_EPIC_1_D24	MEGA_EPIC_1_D24
+MEGA_EPIC_1_D25	MEGA_EPIC_1_D25
+MEGA_EPIC_1_D26	MEGA_EPIC_1_D26
+MEGA_EPIC_1_D27	MEGA_EPIC_1_D27
+MEGA_EPIC_1_D28	MEGA_EPIC_1_D28
+MEGA_EPIC_1_D29	MEGA_EPIC_1_D29
+MEGA_EPIC_1_D30	MEGA_EPIC_1_D30
+MEGA_EPIC_1_D31	MEGA_EPIC_1_D31
+MEGA_EPIC_1_D32	MEGA_EPIC_1_D32
+MEGA_EPIC_1_D33	MEGA_EPIC_1_D33
+MEGA_EPIC_1_D34	MEGA_EPIC_1_D34
+MEGA_EPIC_1_D35	MEGA_EPIC_1_D35
+MEGA_EPIC_1_D36	MEGA_EPIC_1_D36
+MEGA_EPIC_1_D37	MEGA_EPIC_1_D37
+CAN_CHECKED_D0	CAN_CHECKED_D0
+CAN_CHECKED_D1	CAN_CHECKED_D1
+CAN_CHECKED_D2	CAN_CHECKED_D2
+CAN_CHECKED_D3	CAN_CHECKED_D3
+CAN_CHECKED_D4	CAN_CHECKED_D4
+CAN_CHECKED_D5	CAN_CHECKED_D5
+CAN_CHECKED_D6	CAN_CHECKED_D6
+CAN_CHECKED_D7	CAN_CHECKED_D7
+flashWritePending	flashWritePending
+sdWritePending	sdWritePending
+luaOutOfMemory	luaOutOfMemory
+u_bit_864_4	u_bit_864_4
+u_bit_864_5	u_bit_864_5
+u_bit_864_6	u_bit_864_6
+u_bit_864_7	u_bit_864_7
+u_negative879	u_negative879
+CAN_CHECKED_D0_D7	CAN_CHECKED_D0_D7
+CAN_CHECKED_A0	CANchecked MCE18 analog input 0
+CAN_CHECKED_A1	CANchecked MCE18 analog input 1
+CAN_CHECKED_A2	CANchecked MCE18 analog input 2
+CAN_CHECKED_A3	CANchecked MCE18 analog input 3
+CAN_CHECKED_A4	CANchecked MCE18 analog input 4
+CAN_CHECKED_A5	CANchecked MCE18 analog input 5
+CAN_CHECKED_A6	CANchecked MCE18 analog input 6
+CAN_CHECKED_A7	CANchecked MCE18 analog input 7
+CAN_CHECKED_A8	CANchecked MCE18 analog input 8
+lastCanFrameId	lastCanFrameId
+lastCanFrameData0	lastCanFrameData0
+lastCanFrameData1	lastCanFrameData1
+lastCanFrameData2	lastCanFrameData2
+lastCanFrameData3	lastCanFrameData3
+lastCanFrameData4	lastCanFrameData4
+lastCanFrameData5	lastCanFrameData5
+lastCanFrameData6	lastCanFrameData6
+lastCanFrameData7	lastCanFrameData7
+lastCanFrameDlc	lastCanFrameDlc
+lastCanMatchedRow	lastCanMatchedRow
+lastCanMatchedKeycode	canMatchLastGenKey
+lastCanMatchedFunctionId	lastCanMatchFuncId
+canMatches	canMatches
+zeroValue	zeroValue
+presyncfuelcnt1	presyncfuelcnt1
+presyncfuelcnt2	presyncfuelcnt2
+presyncfuelcnt3	presyncfuelcnt3
+aeInstantPulsePw	aeInstantPulsePw
+aeInstantPulseCnt	aeInstantPulseCnt
+CANBUS_KB_1_D0	CANBUS_KB_1_D0
+CANBUS_KB_1_D1	CANBUS_KB_1_D1
+CANBUS_KB_1_D2	CANBUS_KB_1_D2
+CANBUS_KB_1_D3	CANBUS_KB_1_D3
+CANBUS_KB_1_D4	CANBUS_KB_1_D4
+CANBUS_KB_1_D5	CANBUS_KB_1_D5
+CANBUS_KB_1_D6	CANBUS_KB_1_D6
+CANBUS_KB_1_D7	CANBUS_KB_1_D7
+CANBUS_KB_1_D8	CANBUS_KB_1_D8
+CANBUS_KB_1_D9	CANBUS_KB_1_D9
+CANBUS_KB_1_D10	CANBUS_KB_1_D10
+CANBUS_KB_1_D11	CANBUS_KB_1_D11
+CANBUS_KB_1_D12	CANBUS_KB_1_D12
+CANBUS_KB_1_D13	CANBUS_KB_1_D13
+CANBUS_KB_1_D14	CANBUS_KB_1_D14
+CANBUS_KB_1_D15	CANBUS_KB_1_D15
+u_o_c_0	u_o_c_0
+u_o_c_1	u_o_c_1
+u_o_c_2	u_o_c_2
+u_o_c_3	u_o_c_3
+u_o_c_4	u_o_c_4
+u_o_c_5	u_o_c_5
+u_o_c_6	u_o_c_6
+u_o_c_7	u_o_c_7
+u_o_c_8	u_o_c_8
+u_o_c_9	u_o_c_9
+u_o_c_10	u_o_c_10
+u_o_c_11	u_o_c_11
+u_o_c_12	u_o_c_12
+u_o_c_13	u_o_c_13
+u_o_c_14	u_o_c_14
+u_o_c_15	u_o_c_15
+CANBUS_KB_1_D0_D15	CANBUS_KB_1_D0_D15
+canVSSFrontLeft	canVSSFrontLeft
+canVSSFrontRight	canVSSFrontRight
+canVSSRearLeft	canVSSRearLeft
+canVSSRearRight	canVSSRearRight
+steeringAngle	Steering angle
+steeringSpeed	Steering speed
+brakePressure	Brake pressure
+onTriggerError	onTriggerError
+triggerDecoderBaseResetState	triggerDecoderBaseResetState
+MEGA_EPIC_1_OUT_SLOW	MEGA_EPIC_1_OUT_SLOW
+MEGA_EPIC_1_SLOW_D39	MEGA_EPIC_1_SLOW_D39
+MEGA_EPIC_1_SLOW_D40	MEGA_EPIC_1_SLOW_D40
+MEGA_EPIC_1_SLOW_D41	MEGA_EPIC_1_SLOW_D41
+MEGA_EPIC_1_SLOW_D42	MEGA_EPIC_1_SLOW_D42
+MEGA_EPIC_1_SLOW_D43	MEGA_EPIC_1_SLOW_D43
+MEGA_EPIC_1_SLOW_D47	MEGA_EPIC_1_SLOW_D47
+MEGA_EPIC_1_SLOW_D48	MEGA_EPIC_1_SLOW_D48
+MEGA_EPIC_1_SLOW_D49	MEGA_EPIC_1_SLOW_D49
+MEGA_EPIC_1_PWM_T3_D3	MEGA_EPIC_1_PWM_T3_D3
+MEGA_EPIC_1_PWM_T3_D5	MEGA_EPIC_1_PWM_T3_D5
+MEGA_EPIC_1_PWM_T4_D6	MEGA_EPIC_1_PWM_T4_D6
+MEGA_EPIC_1_PWM_T4_D7	MEGA_EPIC_1_PWM_T4_D7
+MEGA_EPIC_1_PWM_T4_D8	MEGA_EPIC_1_PWM_T4_D8
+MEGA_EPIC_1_PWM_T1_D11	MEGA_EPIC_1_PWM_T1_D11
+MEGA_EPIC_1_PWM_T1_D12	MEGA_EPIC_1_PWM_T1_D12
+MEGA_EPIC_1_PWM_T5_D44	MEGA_EPIC_1_PWM_T5_D44
+MEGA_EPIC_1_PWM_T5_D45	MEGA_EPIC_1_PWM_T5_D45
+MEGA_EPIC_1_PWM_T5_D46	MEGA_EPIC_1_PWM_T5_D46
+rot_idle_engaged	rot_idle_engaged
+load_cell1_below_min	load_cell1_below_min
+load_cell1_middle	load_cell1_middle
+load_cell1_above_max	load_cell1_above_max
+load_cell2_below_min	load_cell2_below_min
+load_cell2_middle	load_cell2_middle
+load_cell2_above_max	load_cell2_above_max
+load_cell3_below_min	load_cell3_below_min
+load_cell3_middle	load_cell3_middle
+load_cell3_above_max	load_cell3_above_max
+mega_epic_slow_changed	mega_epic_slow_changed
+time_based_boost_mult_active	time_based_boost_mult_active
+time_based_ignition_adder_active	time_based_ignition_adder_active
+u_me_1_o_c_32	u_me_1_o_c_32
+gps_hmsd_packed	gps_hmsd_packed
+gps_myqsat_packed	gps_myqsat_packed
+gps_hours	gps_hours
+gps_minutes	gps_minutes
+gps_seconds	gps_seconds
+gps_days	gps_days
+gps_months	gps_months
+gps_years	gps_years
+gps_quality	gps_quality
+gps_satellites	gps_satellites
+gps_accuracy	gps_accuracy
+gps_altitude	gps_altitude
+gps_latitude	gps_latitude
+gps_longitude	gps_longitude
+gps_speed	gps_speed
+gps_course	gps_course
+canRxPacketsPerSec	canRxPacketsPerSec
+canTxPacketsPerSec	canTxPacketsPerSec
+rot_idle_acc1	rot_idle_acc1
+rot_idle_acc2	rot_idle_acc2
+rot_idle_acc3	rot_idle_acc3
+time_domain_200hzcounter	200hz_counter
+time_toggle_10ms	toggle_10ms
+time_toggle_25ms	toggle_25ms
+time_toggle_50ms	toggle_50ms
+time_toggle_100ms	toggle_100ms
+time_toggle_200ms	toggle_200ms
+time_toggle_250ms	toggle_250ms
+time_toggle_500ms	toggle_500ms
+time_toggle_1000ms	toggle_1000ms
+cylinderRpm1	cylinderRpm 1
+cylinderRpm2	cylinderRpm 2
+cylinderRpm3	cylinderRpm 3
+cylinderRpm4	cylinderRpm 4
+cylinderRpm5	cylinderRpm 5
+cylinderRpm6	cylinderRpm 6
+cylinderRpm7	cylinderRpm 7
+cylinderRpm8	cylinderRpm 8
+cylinderRpm9	cylinderRpm 9
+cylinderRpm10	cylinderRpm 10
+cylinderRpm11	cylinderRpm 11
+cylinderRpm12	cylinderRpm 12
+cylinderRpmDelta1	cylinderRpmDelta 1
+cylinderRpmDelta2	cylinderRpmDelta 2
+cylinderRpmDelta3	cylinderRpmDelta 3
+cylinderRpmDelta4	cylinderRpmDelta 4
+cylinderRpmDelta5	cylinderRpmDelta 5
+cylinderRpmDelta6	cylinderRpmDelta 6
+cylinderRpmDelta7	cylinderRpmDelta 7
+cylinderRpmDelta8	cylinderRpmDelta 8
+cylinderRpmDelta9	cylinderRpmDelta 9
+cylinderRpmDelta10	cylinderRpmDelta 10
+cylinderRpmDelta11	cylinderRpmDelta 11
+cylinderRpmDelta12	cylinderRpmDelta 12
+adcWouldHaveCrashed	adcWouldHaveCrashed
+adcDidStartWasFalse	adcDidStartWasFalse
+lastFlashWriteDuration	lastFlashWriteDuration
+flashWrites	flashWrites
+flashWriteErrors	flashWriteErrors
+flashErases	flashErases
+flashEraseErrors	flashEraseErrors
+lastSdWriteDuration	lastSdWriteDuration
+sdWriteCount	sdWriteCount
+sdWriteErrors	sdWriteErrors
+storageThreadLoops	storageThreadLoops
+timeGaps100ms	timeGaps100ms
+timeGaps150ms	timeGaps150ms
+timeGaps200ms	timeGaps200ms
+timeGaps250ms	timeGaps250ms
+timeGaps300ms	timeGaps300ms
+timeGaps400ms	timeGaps400ms
+timeGaps500ms	timeGaps500ms
+timeGaps750ms	timeGaps750ms
+timeGaps1000ms	timeGaps1000ms
+timeGaps1500ms	timeGaps1500ms
+timeGaps2000ms	timeGaps2000ms
+burnRequestCnt	burnRequestCnt
+tuneWriteId	Tune write sequence counter
+bootFlashWriteId	writeId from flash at boot
+bootSdWriteId	writeId from SD at boot
+bootConfigPrimaryStatus	primary tune copy status
+bootConfigBackupStatus	backup tune copy status
+burnTimer	burnTimer
+flashIntEraseCnt	flashIntEraseCnt
+intFlashWaitWhileBusyCnt	intFlashWaitWhileBusyCnt
+sd_log_file_index	sd_log_file_index
+canSendMsgCnt	canSendMsgCnt
+time_based_cl_bst_mult_active	time_based_cl_bst_mult_active
+time_based_lambda_adder_active	time_based_lambda_adder_active
+time_based_etb_limit_active	time_based_etb_limit_active
+rot_rev_limit_active	rot_rev_limit_active
+time_based_rpm_limit_active	time_based_rpm_limit_active
+tm_bsd_driving_spd_limit_active	tm_bsd_driving_spd_limit_active
+tm_bsd_driven_spd_limit_active	tm_bsd_driven_spd_limit_active
+gppwmSwitch1	gppwmSwitch1
+gppwmSwitch2	gppwmSwitch2
+gppwmSwitch3	gppwmSwitch3
+gppwmSwitch4	gppwmSwitch4
+speed_rev_limit_active	speed_rev_limit_active
+pit_limiter_active	pit_limiter_active
+genPurposeRpmLimit1Active	General purpose RPM limit 1 active
+genPurposeRpmLimit2Active	General purpose RPM limit 2 active
+genPurposeRpmLimit3Active	General purpose RPM limit 3 active
+crankRevLimitCutting	Crank rev limit cutting
+crankRevLimitSettling	Crank rev limit settling
+crankRevLimitArmPending	Crank rev limit arm pending
+timingEdge1Valid	Timing edge 1 live
+timingEdge2Valid	Timing edge 2 live
+timingEdge3Valid	Timing edge 3 live
+timingEdge4Valid	Timing edge 4 live
+boost_cut_active	Boost cut active
+boost_cut_percent	Boost cut
+u_me_1_1123	u_me_1_1123
+u_me_1_1124	u_me_1_1124
+u_me_1_1125	u_me_1_1125
+u_me_1_1126	u_me_1_1126
+u_me_1_1127	u_me_1_1127
+u_me_1_1128	u_me_1_1128
+u_me_1_1129	u_me_1_1129
+rot_rev_limit_percent	rot_rev_limit_percent
+rot_rev_limit_adder	rot_rev_limit_adder
+rot_rev_limit_accumulator_max	rot_rev_limit_accumulator_max
+rot_rev_limit_accumulator	rot_rev_limit_accumulator
+speed_rev_limit_percent	speed_rev_limit_percent
+pit_limiter_level	Pit limiter level (0=off 1/2/3)
+speed_etb_adjustment	Speed ETB close
+pit_limiter_ignition_retard	Pit limiter ignition retard
+VIRTUAL_OUTPUT_1_16	VIRTUAL_OUTPUT_1_16
+VIRTUAL_OUTPUT_1	VIRTUAL_OUTPUT_1
+VIRTUAL_OUTPUT_2	VIRTUAL_OUTPUT_2
+VIRTUAL_OUTPUT_3	VIRTUAL_OUTPUT_3
+VIRTUAL_OUTPUT_4	VIRTUAL_OUTPUT_4
+VIRTUAL_OUTPUT_5	VIRTUAL_OUTPUT_5
+VIRTUAL_OUTPUT_6	VIRTUAL_OUTPUT_6
+VIRTUAL_OUTPUT_7	VIRTUAL_OUTPUT_7
+VIRTUAL_OUTPUT_8	VIRTUAL_OUTPUT_8
+VIRTUAL_OUTPUT_9	VIRTUAL_OUTPUT_9
+VIRTUAL_OUTPUT_10	VIRTUAL_OUTPUT_10
+VIRTUAL_OUTPUT_11	VIRTUAL_OUTPUT_11
+VIRTUAL_OUTPUT_12	VIRTUAL_OUTPUT_12
+VIRTUAL_OUTPUT_13	VIRTUAL_OUTPUT_13
+VIRTUAL_OUTPUT_14	VIRTUAL_OUTPUT_14
+VIRTUAL_OUTPUT_15	VIRTUAL_OUTPUT_15
+VIRTUAL_OUTPUT_16	VIRTUAL_OUTPUT_16
+randomFuelMultiplier1	randomFuelMultiplier1
+randomFuelMultiplier2	randomFuelMultiplier2
+randomFuelMultiplier3	randomFuelMultiplier3
+randomFuelMultiplier4	randomFuelMultiplier4
+randomIgnitionAdder1	randomIgnitionAdder1
+randomIgnitionAdder2	randomIgnitionAdder2
+randomIgnitionAdder3	randomIgnitionAdder3
+randomIgnitionAdder4	randomIgnitionAdder4
+writingFlashNow	writingFlashNow
+noInjIgnDuringFlashWrite	noInjIgnDuringFlashWrite
+lowBatVoltage	lowBatVoltage
+needSDBurn	needSDBurn
+writingSdNow	writingSdNow
+bootedFromSdTune	Booted from SD tune
+bootedFromBackupTune	Booted from backup tune copy
+etbAutotuneRunning	ETB PID autotune armed
+timebasedBoostTimer	timebasedBoostTimer
+timebasedIgnitionAdderTimer	timebasedIgnitionAdderTimer
+timebasedCLBoostTimer	timebasedCLBoostTimer
+timebasedLambdaAdderTimer	timebasedLambdaAdderTimer
+timebasedEtbLimitTimer	timebasedEtbLimitTimer
+timebasedRPMLimitTimer	timebasedRPMLimitTimer
+timebasedDrivingSpeedLimitTimer	timebasedDrivingSpeedLimitTimer
+timebasedDrivenSpeedLimitTimer	timebasedDrivenSpeedLimitTimer
+rev_limit	Current Rev Limit
+injectorAdvanceTableYAxis	injectorAdvanceTableYAxis
+canAnalogInputs1	canAnalogIn 1
+canAnalogInputs2	canAnalogIn 2
+canAnalogInputs3	canAnalogIn 3
+canAnalogInputs4	canAnalogIn 4
+canAnalogInputs5	canAnalogIn 5
+canAnalogInputs6	canAnalogIn 6
+canAnalogInputs7	canAnalogIn 7
+canAnalogInputs8	canAnalogIn 8
+analogMultiSwitchPosition1	multi_switch_pos 1
+analogMultiSwitchPosition2	multi_switch_pos 2
+analogMultiSwitchPosition3	multi_switch_pos 3
+analogMultiSwitchPosition4	multi_switch_pos 4
+analogMultiSwitchVoltage1	multi_switch_voltage 1
+analogMultiSwitchVoltage2	multi_switch_voltage 2
+analogMultiSwitchVoltage3	multi_switch_voltage 3
+analogMultiSwitchVoltage4	multi_switch_voltage 4
+timeSinceDfcoExit	timeSinceDfcoExit
+bitBuilder1	bitBuilder 1
+bitBuilder2	bitBuilder 2
+bitBuilder3	bitBuilder 3
+bitBuilder4	bitBuilder 4
+bitBuilder5	bitBuilder 5
+bitBuilder6	bitBuilder 6
+bitBuilder7	bitBuilder 7
+bitBuilder8	bitBuilder 8
+canVirtualInputPins	canVirtualInputPins
+luaWasNotOk	luaWasNotOk
+targetSkipRatio	targetSkipRatio
+alternatorTargetVoltage	alternatorTargetVoltage
+alternatorDutyCycle	Alternator duty
+sdCardError	sdCardError
+sdCardKBytesFree	sdCardKBytesFree
+estimatedTorqueNm	Torque: Nm
+estimatedTorqueFtLb	Torque: Ft-Lb
+fuelTank1TripA	Fuel tank 1 trip A
+fuelTank1TripB	Fuel tank 1 trip B
+fuelTank1TripC	Fuel tank 1 trip C
+fuelTank2TripA	Fuel tank 2 trip A
+fuelTank2TripB	Fuel tank 2 trip B
+fuelTank2TripC	Fuel tank 2 trip C
+fuelTank3TripA	Fuel tank 3 trip A
+fuelTank3TripB	Fuel tank 3 trip B
+fuelTank3TripC	Fuel tank 3 trip C
+debugTimer1	debugTimer1
+debugTimer2	debugTimer2
+debugTimer3	debugTimer3
+debugTimer4	debugTimer4
+debugTimer5	debugTimer5
+debugTimer6	debugTimer6
+debugTimer7	debugTimer7
+debugTimer8	debugTimer8
+debugTimer9	debugTimer9
+debugTimer10	debugTimer10
+func1	func1
+func2	func2
+func3	func3
+func4	func4
+func5	func5
+func6	func6
+func7	func7
+func8	func8
+func9	func9
+func10	func10
+vr1TresholdVoltage	vr1TresholdVoltage
+ltitCurrentCorrection	LTIT correction
+coolantPressure	Coolant Pressure
+rawCoolantPressure	rawCoolantPressure
+rawSteeringAngle	Raw steering angle
+transCanSignalMask	Trans: signal mask low
+transCanSignalMaskHigh	Trans: signal mask high
+transTemp	Trans: temperature
+transCalculatedTorque	Trans: calculated engine torque
+transTargetTorque	Trans: target engine torque
+transWheelTorque	Trans: wheel torque
+transTorqueRequestSlow	Trans: slow torque request
+transTorqueRequestFast	Trans: fast torque request
+transTorqueAbsorb	Trans: torque absorption request
+transTorqueCompensation	Trans: torque compensation
+transTorqueProtectionLimit	Trans: torque protection limit
+transClutchSlipPercent	Trans: clutch slip
+transConverterSlipPercent	Trans: converter slip
+transBrakePressure	Trans: brake pressure
+transVehicleSpeed	Trans: vehicle speed
+transLockupPercent	Trans: lockup
+transOutputShaftSpeed	Trans: output shaft speed
+transInputShaftSpeed	Trans: input shaft speed
+transInputShaftSpeedTarget	Trans: input shaft speed target
+transRpmAfterUpshift	Trans: RPM after upshift
+transRpmAfterDownshift	Trans: RPM after downshift
+transNextGearRpm	Trans: next gear RPM
+transIdleRpmRequest	Trans: idle RPM request
+transTargetEngineRpm	Trans: target engine RPM
+transBlipTargetRpm	Trans: blip target RPM
+transOutputLossTorque	Trans: output loss torque
+transGearRatio	Trans: gear ratio
+transErrorCode	Trans: error code
+transCanInvalidFrameCount	Trans: invalid CAN frame count
+transCanTorqueAgeMs	Trans: torque frame age
+transCanGearboxAgeMs	Trans: gearbox frame age
+transCanStatusAgeMs	Trans: status frame age
+transCanSpeedsAgeMs	Trans: speed frame age
+transCanTargetRpmAgeMs	Trans: target RPM frame age
+transTorque	Trans: torque
+transBlipIgnitionAdvance	Trans: blip ignition advance
+transBrakeForcePercent	Trans: brake force
+transCurrentGear	Trans: current gear
+transTargetGear	Trans: target gear
+transNextGear	Trans: next gear
+transRawCanGear	Trans: raw CAN gear value
+transTccSlipPercent	Trans: TCC slip
+transCutPercent	Trans: cut target
+transBlipPercent	Trans: blip target
+transCurrentCutLevel	Trans: current engine cut level
+transClutchAPressure	Trans: clutch A pressure
+transClutchBPressure	Trans: clutch B pressure
+transMode	Trans: mode
+transRange	Trans: selector range
+transDriveMode	Trans: drive mode
+transRawCanMode	Trans: raw CAN mode value
+transProgram	Trans: program
+transTorqueRequestStatus	Trans: torque request status
+transShiftMode	Trans: shift mode
+transTorqueCompensationStatus	Trans: torque compensation status
+transDynamicIndex	Trans: dynamic index
+transCoolingRequest	Trans: cooling request
+transFaultStatus	Trans: fault status
+transStartTorqueLimit	Trans: start torque limit
+transGearboxVariant	Trans: gearbox variant
+transStarterInterlock	Trans: starter interlock
+transOperatingMode	Trans: operating mode
+transLaunchClutchState	Trans: launch clutch state
+transConverterClutchState	Trans: converter clutch state
+transForcedUpshiftState	Trans: forced upshift state
+transCanProtocol	Trans: CAN protocol
+transCanRxFrameMask	Trans: frames seen mask
+transCanFreshFrameMask	Trans: fresh frames mask
+transAnticipationRetardDeg	Trans: shift anticipation retard
+transPostShiftEnrichmentPercent	Trans: post-shift enrichment
+transBlipThrottleTarget	Trans: blip throttle target
+transCantcuDeltaRpm	Trans: CANTCU delta RPM
+transCantcuDeltaTorque	Trans: CANTCU delta torque
+transCantcuLastShiftTime	Trans: CANTCU last shift ms
+transCantcuDlcErrors	Trans: CANTCU short-frame count
+transCantcuLinkState	Trans: CANTCU link state
+transCantcuIntervention	Trans: CANTCU intervention
+transCantcuShifterStatus	Trans: CANTCU shifter status
+transBrakeActive	Trans: brake active
+transTccOverrideActive	Trans: TCC override active
+transShiftAnticipationActive	Trans: shift anticipation active
+transShiftJustCompleted	Trans: shift just completed
+transBlipActive	Trans: blip active
+transBlipBlocked	Trans: blip blocked (safety)
+transTorqueReductionRequested	Trans: torque reduction requested
+transBlipRequested	Trans: blip requested
+transLaunchActive	Trans: launch active
+transCombinedLaunchTransBrake	Trans: combined launch/brake
+transBurnoutActive	Trans: burnout active
+transGearShiftActive	Trans: gear shift active
+transParkingActive	Trans: parking active
+transNeutral	Trans: neutral active
+transHandbrakeActive	Trans: handbrake active
+transFootbrakeActive	Trans: footbrake active
+transAdaptationActive	Trans: adaptation active
+transConverterLocked	Trans: converter locked
+transOilFanActive	Trans: oil fan active
+transSafeMode	Trans: safe mode
+transCanOnline	Trans: all CAN frames fresh
+transCantcuV12	Trans: CANTCU v1.2 frames seen
+transCantcuPaddleUp	Trans: CANTCU upshift paddle
+transCantcuPaddleDown	Trans: CANTCU downshift paddle
+transCantcuRacePlus	Trans: CANTCU Race+ active
+transCantcuConverterUnlock	Trans: CANTCU converter open
+crankRevLimitActive	Cranking rev limit armed
+guessPhaseFlipSettle	Guess: flip settling
+freqDCSensor1Frequency	FreqDCSensor1 frequency
+freqDCSensor1DutyCycle	FreqDCSensor1 duty cycle
+freqDCSensor1EdgeCounter	FreqDCSensor1 edge counter
+freqDCSensor2Frequency	FreqDCSensor2 frequency
+freqDCSensor2DutyCycle	FreqDCSensor2 duty cycle
+freqDCSensor2EdgeCounter	FreqDCSensor2 edge counter
+freqDCSensor3Frequency	FreqDCSensor3 frequency
+freqDCSensor3DutyCycle	FreqDCSensor3 duty cycle
+freqDCSensor3EdgeCounter	FreqDCSensor3 edge counter
+freqDCSensor4Frequency	FreqDCSensor4 frequency
+freqDCSensor4DutyCycle	FreqDCSensor4 duty cycle
+freqDCSensor4EdgeCounter	FreqDCSensor4 edge counter
+freqDCSensor5Frequency	FreqDCSensor5 frequency
+freqDCSensor5DutyCycle	FreqDCSensor5 duty cycle
+freqDCSensor5EdgeCounter	FreqDCSensor5 edge counter
+freqDCSensor6Frequency	FreqDCSensor6 frequency
+freqDCSensor6DutyCycle	FreqDCSensor6 duty cycle
+freqDCSensor6EdgeCounter	FreqDCSensor6 edge counter
+freqDCSensor7Frequency	FreqDCSensor7 frequency
+freqDCSensor7DutyCycle	FreqDCSensor7 duty cycle
+freqDCSensor7EdgeCounter	FreqDCSensor7 edge counter
+freqDCSensor8Frequency	FreqDCSensor8 frequency
+freqDCSensor8DutyCycle	FreqDCSensor8 duty cycle
+freqDCSensor8EdgeCounter	FreqDCSensor8 edge counter
+crankRevLimitRelease	Crank rev limit end reason
+crankRevLimitIdleRef	Crank rev limit idle ref
+crankRevLimitSettleSec	Crank rev limit settle time
+timingEdge1RiseBtdc	Timing edge 1 rising BTDC
+timingEdge1FallBtdc	Timing edge 1 falling BTDC
+timingEdge1WidthMs	Timing edge 1 edge width
+timingEdge1RiseBtdcAvg	Timing edge 1 rise BTDC avg
+timingEdge1FallBtdcAvg	Timing edge 1 fall BTDC avg
+timingEdge2RiseBtdc	Timing edge 2 rising BTDC
+timingEdge2FallBtdc	Timing edge 2 falling BTDC
+timingEdge2WidthMs	Timing edge 2 edge width
+timingEdge2RiseBtdcAvg	Timing edge 2 rise BTDC avg
+timingEdge2FallBtdcAvg	Timing edge 2 fall BTDC avg
+timingEdge3RiseBtdc	Timing edge 3 rising BTDC
+timingEdge3FallBtdc	Timing edge 3 falling BTDC
+timingEdge3WidthMs	Timing edge 3 edge width
+timingEdge3RiseBtdcAvg	Timing edge 3 rise BTDC avg
+timingEdge3FallBtdcAvg	Timing edge 3 fall BTDC avg
+timingEdge4RiseBtdc	Timing edge 4 rising BTDC
+timingEdge4FallBtdc	Timing edge 4 falling BTDC
+timingEdge4WidthMs	Timing edge 4 edge width
+timingEdge4RiseBtdcAvg	Timing edge 4 rise BTDC avg
+timingEdge4FallBtdcAvg	Timing edge 4 fall BTDC avg
+rawAnalogAccelX	Raw analog accel X
+rawAnalogAccelY	Raw analog accel Y
+rawAnalogAccelZ	Raw analog accel Z
+misfireCylinderBitmap	Misfire: cylinder bitmap
+misfireEventCounter	Misfire: event count
+misfireRate1	Misfire rate 1
+misfireRate2	Misfire rate 2
+misfireRate3	Misfire rate 3
+misfireRate4	Misfire rate 4
+misfireRate5	Misfire rate 5
+misfireRate6	Misfire rate 6
+misfireRate7	Misfire rate 7
+misfireRate8	Misfire rate 8
+misfireRate9	Misfire rate 9
+misfireRate10	Misfire rate 10
+misfireRate11	Misfire rate 11
+misfireRate12	Misfire rate 12
+misfireDetected	Misfire detected
+cel_misfire	CEL: misfire
+isOilPressureError	Error: Oil pressure
+injDipDeadBits	Injector dip dead bitmap
+injDipWeakBits	Injector dip weak bitmap
+coilDipDeadBits	Coil dip dead bitmap
+coilDipWeakBits	Coil dip weak bitmap
+fuelPumpDipVolts	Fuel pump dip volts
+fuelPumpDipHealth	Fuel pump dip health
+injDipVolts1	Injector dip volts 1
+injDipVolts2	Injector dip volts 2
+injDipVolts3	Injector dip volts 3
+injDipVolts4	Injector dip volts 4
+injDipVolts5	Injector dip volts 5
+injDipVolts6	Injector dip volts 6
+injDipVolts7	Injector dip volts 7
+injDipVolts8	Injector dip volts 8
+injDipVolts9	Injector dip volts 9
+injDipVolts10	Injector dip volts 10
+injDipVolts11	Injector dip volts 11
+injDipVolts12	Injector dip volts 12
+coilDipVolts1	Coil dip volts 1
+coilDipVolts2	Coil dip volts 2
+coilDipVolts3	Coil dip volts 3
+coilDipVolts4	Coil dip volts 4
+coilDipVolts5	Coil dip volts 5
+coilDipVolts6	Coil dip volts 6
+coilDipVolts7	Coil dip volts 7
+coilDipVolts8	Coil dip volts 8
+coilDipVolts9	Coil dip volts 9
+coilDipVolts10	Coil dip volts 10
+coilDipVolts11	Coil dip volts 11
+coilDipVolts12	Coil dip volts 12
+injDipHealth1	Injector dip health 1
+injDipHealth2	Injector dip health 2
+injDipHealth3	Injector dip health 3
+injDipHealth4	Injector dip health 4
+injDipHealth5	Injector dip health 5
+injDipHealth6	Injector dip health 6
+injDipHealth7	Injector dip health 7
+injDipHealth8	Injector dip health 8
+injDipHealth9	Injector dip health 9
+injDipHealth10	Injector dip health 10
+injDipHealth11	Injector dip health 11
+injDipHealth12	Injector dip health 12
+coilDipHealth1	Coil dip health 1
+coilDipHealth2	Coil dip health 2
+coilDipHealth3	Coil dip health 3
+coilDipHealth4	Coil dip health 4
+coilDipHealth5	Coil dip health 5
+coilDipHealth6	Coil dip health 6
+coilDipHealth7	Coil dip health 7
+coilDipHealth8	Coil dip health 8
+coilDipHealth9	Coil dip health 9
+coilDipHealth10	Coil dip health 10
+coilDipHealth11	Coil dip health 11
+coilDipHealth12	Coil dip health 12
+sdBlockReads	SD: block reads
+sdBlockWrites	SD: block writes
+sdBlockFailures	SD: block failures
+sdLastBlockOpMs	SD: last block op ms
+sdFsFailures	SD: FS failures
+sdMountAttempts	SD: mount attempts
+sdMountFailures	SD: mount failures
+sdConnectAttempts	SD: card probe attempts
+sdConnectFailures	SD: card probe failures
+sdProbeStage	SD: card probe stage
+sdConnectMark	SD: card connect mark
+clutchSlipRatio	Clutch slip ratio
+powerValvePosition	Power valve position
+powerValveTarget	Power valve target
+hellaOpsTFuelDiagnostics	Hella OPS+T fuel diagnostics
+lambdaValue3	Lambda 3
+RealLambdaValue3	RealLambdaValue3
+rawAfr3	rawAfr3
+lambdaValue4	Lambda 4
+RealLambdaValue4	RealLambdaValue4
+rawAfr4	rawAfr4
+lambdaValue5	Lambda 5
+RealLambdaValue5	RealLambdaValue5
+rawAfr5	rawAfr5
+lambdaValue6	Lambda 6
+RealLambdaValue6	RealLambdaValue6
+rawAfr6	rawAfr6
+lambdaValue7	Lambda 7
+RealLambdaValue7	RealLambdaValue7
+rawAfr7	rawAfr7
+lambdaValue8	Lambda 8
+RealLambdaValue8	RealLambdaValue8
+rawAfr8	rawAfr8
+AFRValue3	Air/Fuel Ratio 3
+AFRValue4	Air/Fuel Ratio 4
+AFRValue5	Air/Fuel Ratio 5
+AFRValue6	Air/Fuel Ratio 6
+AFRValue7	Air/Fuel Ratio 7
+AFRValue8	Air/Fuel Ratio 8
+RealAFRValue3	Smoothed Air/Fuel Ratio 3
+RealAFRValue4	Smoothed Air/Fuel Ratio 4
+RealAFRValue5	Smoothed Air/Fuel Ratio 5
+RealAFRValue6	Smoothed Air/Fuel Ratio 6
+RealAFRValue7	Smoothed Air/Fuel Ratio 7
+RealAFRValue8	Smoothed Air/Fuel Ratio 8
+totalFuelCorrection	Fuel: Total correction
+running_postCrankingFuelCorrection	Fuel: Post cranking mult
+running_intakeTemperatureCoefficient	Fuel: IAT correction
+running_coolantTemperatureCoefficient	Fuel: CLT correction
+running_timeSinceCrankingInSecs	running_timeSinceCrankingInSecs
+running_baseFuel	Fuel: base cycle mass
+running_fuel	Fuel: running
+afrTableYAxis	afrTableYAxis
+targetLambda	Fuel: target lambda
+targetAFR	Fuel: target AFR
+stoichiometricRatio	Fuel: Stoich ratio
+sdTcharge_coff	sdTcharge_coff
+sdAirMassInOneCylinder	Air: Cylinder airmass
+normalizedCylinderFilling	Air: Normalized cyl filling
+brokenInjector	brokenInjector
+idealEngineTorque	Torque: Estimate
+torqueEstIndicated	Torque: Indicated (before losses)
+torqueEstLossNm	Torque: Friction + pumping loss
+torqueEstPowerKw	Power: Estimate kW
+torqueEstPowerHp	Power: Estimate hp
+torqueEstLoadUsed	Torque: table load axis
+torqueEstSparkMult	Torque: Spark retard efficiency
+torqueEstLambdaMult	Torque: Lambda efficiency
+torqueEstTableMult	Torque: 6x6 table multiplier
+injectorHwIssue	injectorHwIssue
+baseDwell	Ignition: base dwell
+sparkDwell	Ignition: coil charge time
+dwellDurationAngle	Ignition: dwell duration
+cltTimingCorrection	Ign: CLT correction
+timingIatCorrection	Ign: IAT correction
+timingPidCorrection	Idle: Timing adjustment
+dfcoTimingRetard	DFCO: Timing retard
+dfcoRetardTableRaw	DFCO: retard table raw read
+dfcoEntryLoad	DFCO: latched entry load
+ignitionCorrections	Ignition: Corrections SUM
+ignitionTableAdvance	Ignition: Raw table advance
+baseIgnitionAdvance	Timing: base ignition
+correctedIgnitionAdvance	Timing: ignition
+runningAdvance	Ignition: Running advance
+ignitionAdvanceCorrections	Ignition: Advance corrections
+tractionAdvanceDrop	Traction: timing correction
+dwellVoltageCorrection	Ign: Dwell voltage correction
+luaTimingAdd	Ign: Lua timing add
+luaTimingMult	Ign: Lua timing mult
+luaIgnitionSkip	Ign: Lua Spark Skip
+sparkSpeedModelActive	Ign: speed model active
+sparkSpeedModelRippleConverged	Ign: speed model ripple in use
+trailingSparkAngle	Ign: Trailing spark deg
+rpmForIgnitionTableDot	rpmForIgnitionTableDot
+rpmForIgnitionIdleTableDot	rpmForIgnitionIdleTableDot
+loadForIgnitionTableDot	loadForIgnitionTableDot
+crankToRunTimingTaper	Ign: crank-to-run taper
+sparkSpeedModelAlphaRpmS	Ign: speed model accel
+sparkSpeedModelLastCorrectionUs	Ign: speed model correction
+sparkOverdwellCapFired	Ign: overdwell cap fires
+m_knockLevel	Knock: Current level
+m_knockCyl1	Knock: Cyl 1
+m_knockCyl2	Knock: Cyl 2
+m_knockCyl3	Knock: Cyl 3
+m_knockCyl4	Knock: Cyl 4
+m_knockCyl5	Knock: Cyl 5
+m_knockCyl6	Knock: Cyl 6
+m_knockCyl7	Knock: Cyl 7
+m_knockCyl8	Knock: Cyl 8
+m_knockCyl9	Knock: Cyl 9
+m_knockCyl10	Knock: Cyl 10
+m_knockCyl11	Knock: Cyl 11
+m_knockCyl12	Knock: Cyl 12
+m_knockRetard	Knock: Retard
+m_knockThreshold	Knock: Threshold
+m_knockCount	Knock: Count
+m_maximumRetard	Knock: Max retard
+m_knockFrequencyStart	Knock: Start Freq
+m_knockFrequencyStep	Knock: Step Freq
+m_knockFuelTrimMultiplier	Knock: Fuel trim when knock
+m_digitalKnockCount1	Ext Knock: cyl count 1
+m_digitalKnockCount2	Ext Knock: cyl count 2
+m_digitalKnockCount3	Ext Knock: cyl count 3
+m_digitalKnockCount4	Ext Knock: cyl count 4
+m_digitalKnockCount5	Ext Knock: cyl count 5
+m_digitalKnockCount6	Ext Knock: cyl count 6
+m_digitalKnockCount7	Ext Knock: cyl count 7
+m_digitalKnockCount8	Ext Knock: cyl count 8
+m_digitalKnockCount9	Ext Knock: cyl count 9
+m_digitalKnockCount10	Ext Knock: cyl count 10
+m_digitalKnockCount11	Ext Knock: cyl count 11
+m_digitalKnockCount12	Ext Knock: cyl count 12
+m_isPriming	IsFuelPriming
+tcu_DesiredGear	TCU: Desired Gear
+tcu_CurrentGear	TCU: Current Gear
+tcu_tcRatio	TCU: Torque Converter Ratio
+tcu_lastShiftTime	tcu_lastShiftTime
+tcu_currentRange	TCU: Current Range
+tcu_activeShiftMap	TCU: Active Shift Map
+tcu_pressureControlDuty	TCU: EPC Duty
+tcu_torqueConverterDuty	TCU: TC Duty
+tcu_shiftingFrom	tcu_shiftingFrom
+tcu_shiftingTo	tcu_shiftingTo
+m_shiftTimeGear	m_shiftTimeGear
+tcu_init	tcu_init
+tcu_isShifting	tcu_isShifting
+m_shiftTime	m_shiftTime
+tcu_shift_skip_gear	tcu_shift_skip_gear
+tcu_gear_pin_1	tcu_gear_pin_1
+tcu_gear_pin_2	tcu_gear_pin_2
+tcu_gear_pin_3	tcu_gear_pin_3
+tcu_gear_pin_4	tcu_gear_pin_4
+tcu_gear_pin_5	tcu_gear_pin_5
+tcu_gear_pin_6	tcu_gear_pin_6
+tcu_gear_pin_7	tcu_gear_pin_7
+tcu_gear_pin_8	tcu_gear_pin_8
+tcu_gear_pin_9	tcu_gear_pin_9
+tcu_gear_pin_10	tcu_gear_pin_10
+tcu_autoshift_enabled	tcu_autoshift_enabled
+tcu_solenoid_1	tcu_solenoid_1
+tcu_solenoid_2	tcu_solenoid_2
+tcu_solenoid_3	tcu_solenoid_3
+tcu_solenoid_4	tcu_solenoid_4
+tcu_solenoid_5	tcu_solenoid_5
+tcu_solenoid_6	tcu_solenoid_6
+tcu_solenoid_7	tcu_solenoid_7
+tcu_solenoid_8	tcu_solenoid_8
+tcu_solenoid_9	tcu_solenoid_9
+tcu_solenoid_10	tcu_solenoid_10
+tcu_solenoid_11	tcu_solenoid_11
+tcu_solenoid_12	tcu_solenoid_12
+tcu_shift_up	tcu_shift_up
+tcu_shift_down	tcu_shift_down
+tcu_range_state1	tcu_range_state 1
+tcu_range_state2	tcu_range_state 2
+tcu_range_state3	tcu_range_state 3
+tcu_range_state4	tcu_range_state 4
+tcu_range_state5	tcu_range_state 5
+tcu_range_state6	tcu_range_state 6
+tcu_range_state7	tcu_range_state 7
+tcu_range_state8	tcu_range_state 8
+tcu_range_state9	tcu_range_state 9
+tcu_range_state10	tcu_range_state 10
+tcu_airmass_axis	tcu_airmass_axis
+tcu_torque_axis	TCU: Estimated torque input
+throttleUseWotModel	Air: Throttle model WOT
+throttleModelCrossoverAngle	Air: Throttle crossover pos
+throttleEstimatedFlow	Air: Throttle flow estimate
+m_requested_pump	GDI: HPFP duration
+fuel_requested_percent	GDI: HPFP requested duty
+fuel_requested_percent_pi	GDI: percent_pi
+noValve	GDI: HPFP no Valve control output
+angleAboveMin	GDI: HPFP angle above min
+isHpfpActive	GDI: HPFP Active
+HpfpValveState	GDI: HPFP Valve state
+m_pressureTarget_kPa	GDI: target pressure
+hpfp_p_control_percent	hpfp_p_control_percent
+hpfp_i_control_percent	hpfp_i_control_percent
+nextLobe	GDI: next lobe N
+di_nextStart	GDI: valve activation angle
+HpfdActivationPhase	GDI: HPFP activation angle
+HpfdDeactivationPhase	GDI: HPFP deactivation angle
+m_deadtime	injector deadtime
+pressureDelta	Fuel: Injector pressure delta
+pressureRatio	Fuel: Injector pressure ratio
+pressureCorrectionReference	Fuel: corr reference pressure
+m_massFlowRate	Fuel: Injector mass flow
+retardThresholdRpm	Launch: Retard threshold RPM
+launchActivatePinState	launchActivatePinState
+launchActivatePinRpmLockState	launchActivatePinRpmLockState
+prevLaunchActivatePinRpmLockState	prevLaunchActivatePinRpmLockState
+isPreLaunchCondition	isPreLaunchCondition
+isLaunchCondition	Launch: isLaunchCondition
+isSwitchActivated	Launch: isSwitchActivated
+isClutchActivated	Launch: isClutchActivated
+isClutchUpActivated	Launch: isClutchUpActivated
+isBrakePedalActivated	isBrakePedalActivated
+isValidInputPin	Launch: isValidInputPin
+isTpsActivated	Launch: isTpsActivated
+activateSwitchCondition	Launch: activateSwitchCondition
+rpmLaunchCondition	rpmLaunchCondition
+rpmPreLaunchCondition	rpmPreLaunchCondition
+speedCondition	Launch: speedCondition
+tpsCondition	Launch: tpsCondition
+luaLaunchState	luaLaunchState
+isRpmLaunchLocked	isRpmLaunchLocked
+previousLaunchCondition	previousLaunchCondition
+rpmLaunchLockedRpm	rpmLaunchLockedRpm
+m_launchCorrectionsEndRpm	m_launchCorrectionsEndRpm
+launchSparkSkipRatio	launchSparkSkipRatio
+isTorqueReductionTriggerPinValid	isTorqueReductionTriggerPinValid
+torqueReductionTriggerPinState	torqueReductionTriggerPinState
+isTimeConditionSatisfied	isTimeConditionSatisfied
+isRpmConditionSatisfied	isRpmConditionSatisfied
+isAppConditionSatisfied	isAppConditionSatisfied
+isFlatShiftConditionSatisfied	isFlatShiftConditionSatisfied
+prevIsFlatShiftConditionSatisfied	prevIsFlatShiftConditionSatisfied
+isBelowTemperatureThreshold	isBelowTemperatureThreshold
+taper_active	taper_active
+trqRedCutXaxisValue	trqRedCutXaxisValue
+trqRedTimeXaxisValue	trqRedTimeXaxisValue
+trqRedIgnRetXaxisValue	trqRedIgnRetXaxisValue
+trqRedBlipThrottleXaxisValue	trqRedBlipThrottleXaxisValue
+trqRedBlipIgnXaxisValue	trqRedBlipIgnXaxisValue
+isAntilagCondition	isAntilagCondition
+ALSMinRPMCondition	ALSMinRPMCondition
+ALSMaxRPMCondition	ALSMaxRPMCondition
+ALSMinCLTCondition	ALSMinCLTCondition
+ALSMaxCLTCondition	ALSMaxCLTCondition
+ALSMaxEGTCondition	ALSMaxEGTCondition
+ALSMaxThrottleIntentCondition	ALSMaxThrottleIntentCondition
+ALSMinThrottleIntentCondition	ALSMinThrottleIntentCondition
+isALSSwitchActivated	isALSSwitchActivated
+ALSActivatePinState	ALSActivatePinState
+ALSSwitchCondition	ALSSwitchCondition
+ALSTimerCondition	ALSTimerCondition
+ALSMinMapCondition	ALSMinMapCondition
+ALSMaxMapCondition	ALSMaxMapCondition
+luaAntilagState	luaAntilagState
+ALSTimedOut	ALSTimedOut
+ALSLatchActive	ALSLatchActive
+ALSTimeoutStartCondition	ALSTimeoutStartCondition
+ALSInstantEndCondition	ALSInstantEndCondition
+ALSStartCondition	ALSStartCondition
+alsProActive	ALS Pro: active
+alsArmedIdleActive	ALS armed idle: active
+alsArmedTimedOut	ALS armed idle: timed out
+fuelALSCorrection	fuelALSCorrection
+ALSTimeRemaining	ALSTimeRemaining
+alsProRpmTarget	ALS Pro: target RPM
+alsProCut	ALS Pro: cut
+alsProCutPTerm	ALS Pro: cut P term
+alsProCutITerm	ALS Pro: cut I term
+alsProTiming	ALS Pro: timing
+alsArmedTimeRemaining	ALS armed idle: time left
+alsArmedAirBlend	ALS armed idle: air blend
+isTpsInvalid	isTpsInvalid
+m_shouldResetPid	m_shouldResetPid
+isBelowClosedLoopThreshold	isBelowClosedLoopThreshold
+isNotClosedLoop	isNotClosedLoop
+isZeroRpm	isZeroRpm
+hasInitBoost	hasInitBoost
+rpmTooLow	rpmTooLow
+tpsTooLow	tpsTooLow
+mapTooLow	mapTooLow
+isPlantValid	isPlantValid
+isBoostControlled	isBoostControlled
+boostSolenoidTestActive	boostSolenoidTestActive
+lowerWgSolenoidTestActive	lowerWgSolenoidTestActive
+luaTargetAdd	Boost: Lua target add
+luaTargetMult	Boost: Lua target mult
+boostControlTarget	Boost: Target
+openLoopPart	Boost: Open loop
+luaOpenLoopAdd	Boost: Lua open loop add
+boostControllerClosedLoopPart	Boost: Closed loop
+boostOutput	Boost: Output
+lwgDutyPct	Lower WG port output
+boostCutFeatherRatio	boostCutFeatherRatio
+acButtonState	AC switch
+m_acEnabled	AC enabled
+engineTooSlow	AC engine too slow
+engineTooFast	AC engine too fast
+noClt	AC no CLT
+engineTooHot	AC engine too hot
+tpsTooHigh	AC tps too high
+isDisabledByLua	AC disabled by Lua
+acCompressorState	AC compressor on
+acPressureTooLow	AC pressure too low
+acPressureTooHigh	AC pressure too high
+isNitrousArmed	isNitrousArmed
+isNitrousSpeedCondition	isNitrousSpeedCondition
+isNitrousTpsCondition	isNitrousTpsCondition
+isNitrousCltCondition	isNitrousCltCondition
+isNitrousMapCondition	isNitrousMapCondition
+isNitrousAfrCondition	isNitrousAfrCondition
+isNitrousRpmCondition	isNitrousRpmCondition
+isNitrousCondition	isNitrousCondition
+isNitrousFlatShiftCut	isNitrousFlatShiftCut
+isNitrousSolenoidActive	isNitrousSolenoidActive
+fan1cranking	fan1cranking
+fan1notRunning	fan1notRunning
+fan1disabledWhileEngineStopped	fan1Engine stopped
+fan1brokenClt	fan1Broken CLT
+fan1enabledForAc	fan1Enable for AC
+fan1hot	fan1Above hot threshold
+fan1cold	fan1Below cold threshold
+fan1disabledBySpeed	fan1disabledBySpeed
+fan1m_state	fan1On
+fan1fan_pwm_started	fan1fan_pwm_started
+fan1inhibitedByAse	fan1After-start enrichment
+fan1radiatorFanStatus	fan1radiatorFanStatus
+fan1Pwm	fan1Pwm
+fan2cranking	fan2cranking
+fan2notRunning	fan2notRunning
+fan2disabledWhileEngineStopped	fan2Engine stopped
+fan2brokenClt	fan2Broken CLT
+fan2enabledForAc	fan2Enable for AC
+fan2hot	fan2Above hot threshold
+fan2cold	fan2Below cold threshold
+fan2disabledBySpeed	fan2disabledBySpeed
+fan2m_state	fan2On
+fan2fan_pwm_started	fan2fan_pwm_started
+fan2inhibitedByAse	fan2After-start enrichment
+fan2radiatorFanStatus	fan2radiatorFanStatus
+fan2Pwm	fan2Pwm
+waterPumpcranking	waterPumpcranking
+waterPumpnotRunning	waterPumpnotRunning
+waterPumpdisabledWhileEngineStopped	waterPumpEngine stopped
+waterPumpbrokenClt	waterPumpBroken CLT
+waterPumpenabledForAc	waterPumpEnable for AC
+waterPumphot	waterPumpAbove hot threshold
+waterPumpcold	waterPumpBelow cold threshold
+waterPumpdisabledBySpeed	waterPumpdisabledBySpeed
+waterPumpm_state	waterPumpOn
+waterPumpfan_pwm_started	waterPumpfan_pwm_started
+waterPumpinhibitedByAse	waterPumpAfter-start enrichment
+waterPumpradiatorFanStatus	waterPumpradiatorFanStatus
+waterPumpPwm	waterPumpPwm
+waterPump2cranking	waterPump2cranking
+waterPump2notRunning	waterPump2notRunning
+waterPump2disabledWhileEngineStopped	waterPump2Engine stopped
+waterPump2brokenClt	waterPump2Broken CLT
+waterPump2enabledForAc	waterPump2Enable for AC
+waterPump2hot	waterPump2Above hot threshold
+waterPump2cold	waterPump2Below cold threshold
+waterPump2disabledBySpeed	waterPump2disabledBySpeed
+waterPump2m_state	waterPump2On
+waterPump2fan_pwm_started	waterPump2fan_pwm_started
+waterPump2inhibitedByAse	waterPump2After-start enrichment
+waterPump2radiatorFanStatus	waterPump2radiatorFanStatus
+waterPump2Pwm	waterPump2Pwm
+isPrime	isPrime
+engineTurnedRecently	engineTurnedRecently
+isFuelPumpOn	isFuelPumpOn
+ignitionOn	ignitionOn
+tpsFuelPumpPrime	tpsFuelPumpPrime
+fuelPumpForceState	fuelPumpForceState
+isBenchTest	Main relay: Bench test
+hasIgnitionVoltage	Main relay: Has IGN voltage
+mainRelayState	Main relay: On
+delayedShutoffRequested	Main relay: Delayed shutoff
+cltKeepAlive	Main relay: CLT keep-alive
+pinKeepAlive	Main relay: Pin keep-alive
+injectionMass1	injectionMass 1
+injectionMass2	injectionMass 2
+injectionMass3	injectionMass 3
+injectionMass4	injectionMass 4
+injectionMass5	injectionMass 5
+injectionMass6	injectionMass 6
+injectionMass7	injectionMass 7
+injectionMass8	injectionMass 8
+injectionMass9	injectionMass 9
+injectionMass10	injectionMass 10
+injectionMass11	injectionMass 11
+injectionMass12	injectionMass 12
+lua_fuelAdd	Lua: Fuel add
+lua_fuelMult	Lua: Fuel mult
+lua_clutchUpState	lua_clutchUpState
+lua_brakePedalState	lua_brakePedalState
+lua_acRequestState	lua_acRequestState
+lua_luaDisableEtb	lua_luaDisableEtb
+lua_luaIgnCut	lua_luaIgnCut
+lua_luaFuelCut	lua_luaFuelCut
+lua_clutchDownState	lua_clutchDownState
+lua_disableDecelerationFuelCutOff	lua_disableDecelerationFuelCutOff
+lua_torqueReductionState	lua_torqueReductionState
+sd_tCharge	Air: Charge temperature estimate
+sd_tChargeK	Air: Charge temperature estimate K
+crankingFuel_coolantTemperatureCoefficient	Fuel: cranking CLT mult
+crankingFuel_tpsCoefficient	Fuel: cranking TPS mult
+crankingFuel_baseFuel	Fuel: Cranking cycle base mass
+crankingFuel_fuel	Fuel: Cranking cycle mass
+baroCorrection	Fuel: Barometric pressure mult
+hellenBoardId	Detected Board ID
+clutchUpState	Clutch: up
+brakePedalState	Brake switch
+etbPedalTargetSwitchState	etbPedalTargetSwitchState
+boostControlSwitchState	boostControlSwitchState
+coastingFuelCutSwitchState	coastingFuelCutSwitchState
+startStopState	startStopState
+smartChipState	smartChipState
+smartChipRestartCounter	smartChipRestartCounter
+smartChipAliveCounter	smartChipAliveCounter
+startStopPhysicalState	startStopPhysicalState
+acrActive	Harley ACR Active
+acrEngineMovedRecently	acrEngineMovedRecently
+heaterControlEnabled	heaterControlEnabled
+luaDigitalState0	luaDigitalState0
+luaDigitalState1	luaDigitalState1
+logicOutputIgnCut	logicOutputIgnCut
+logicOutputFuelCut	logicOutputFuelCut
+logicOutputRpmLimit	logicOutputRpmLimit
+luaDigitalState2	luaDigitalState2
+luaDigitalState3	luaDigitalState3
+clutchDownState	Clutch: down
+startStopStateToggleCounter	startStopStateToggleCounter
+currentVe	currentVe
+currentMafCorrection	currentMafCorrection
+mafAirChargeLoad	mafAirChargeLoad
+sdAirmass	sdAirmass
+mafAirmass	mafAirmass
+tmfAirmass	tmfAirmass
+sdLoad	sdLoad
+mafLoad	mafLoad
+tmfLoad	tmfLoad
+luaHardSparkSkip	luaHardSparkSkip
+tractionControlSparkSkip	tractionControlSparkSkip
+ALSHardSparkSkip	ALSHardSparkSkip
+fuelInjectionCounter	Fuel: Injection counter
+globalSparkCounter	Ign: Spark counter
+fuelingLoad	Fuel: Load
+ignitionLoad	Ignition: load
+veTableYAxis	veTableYAxis
+veTableIdleYAxis	veTableIdleYAxis
+overDwellCanceledCounter	Ignition: overcharge canceled
+overDwellNotScheduledCounter	Ignition: overDwellNotScheduled
+sparkOutOfOrderCounter	Ignition: sparkOutOfOrder
+dwellUnderChargeCounter	Ignition: undecharge warnings
+dwellOverChargeCounter	Ignition: overcharge warnings
+dwellActualRatio	Ignition: Dwell deviation
+stftCorrection1	STFT: Bank 1
+stftCorrection2	STFT: Bank 2
+tpsFrom	Fuel: TPS AE from
+tpsTo	Fuel: TPS AE to
+deltaTps	Fuel: TPS AE change
+extraFuel	Fuel: TPS extraFuel
+valueFromTable	Fuel: TPS valueFromTable
+tpsAeCycleMult	tpsAeCycleMult
+isAboveAccelThreshold	Fuel: TPS AE Active
+isBelowDecelThreshold	Fuel: TPS Decel Active
+isFractionalEnrichment	isFractionalEnrichment
+belowEpsilon	Fuel: TPS AE: below threshold
+tooShort	Fuel: TPS AE: too short
+extraShot	Fuel: TPSAE ExtraShot
+m_accelEventJustOccurred	m_accelEventJustOccurred
+tpsAeCycleCntWait	tpsAeCycleCntWait
+m_tpsExtraShotTimer	m_tpsExtraShotTimer
+fractionalInjFuel	Fuel: TPS AE fractionalInjFuel
+accumulatedValue	accumulatedValue
+maxExtraPerCycle	maxExtraPerCycle
+maxExtraPerPeriod	maxExtraPerPeriod
+maxInjectedPerPeriod	maxInjectedPerPeriod
+cycleCnt	cycleCnt
+wotTps	Fuel: WOT TPS
+tpsAeCycleCnt	Engine cycles AE duration
+AccelThreshold	AccelThreshold
+deltaTpsAverageThreshold	deltaTpsAverageThreshold
+smoothedDeltaTps	smoothedDeltaTps
+tpsaeburnskip	tpsaeburnskip
+curaeCltCorr	curaeCltCorr
+accelEventTriggeredCnt	accelEventTriggeredCnt
+aeDeltaMaxStep	Fuel: AE delta max step
+aeDeltaTimed	Fuel: AE delta timed
+aeDeltaSpan	Fuel: AE delta span
+aeDeltaFloor	Fuel: AE delta from floor
+aeDeltaFall	Fuel: AE delta fall
+aeDeltaMinStep	Fuel: AE delta min step
+aeDeltaTimedFall	Fuel: AE delta timed fall
+aeDeltaNewestPair	Fuel: AE delta newest pair
+aeDeltaNewestFall	Fuel: AE delta newest fall
+aeInstantPulseDeltaTps	Fuel: AE instant pulse delta TPS
+decelTps	Fuel: TPS decel change
+decelFrom	Fuel: TPS decel from
+decelTo	Fuel: TPS decel to
+DecelThreshold	Fuel: TPS decel threshold
+decelFuelMult	Fuel: TPS decel fuel multiplier
+tpsDecelCnt	Engine cycles decel duration
+decelEventTriggeredCnt	decelEventTriggeredCnt
+aeWindowSamples	Fuel: AE window samples
+aeWindowMs	Fuel: AE window
+aeDeltaStride	Fuel: AE delta stride
+aeIgnRetardLatched	Ign: AE retard latched
+aeIgnRetardApplied	Ign: AE retard applied
+aeIgnRetardCycleCnt	Ign: AE retard engine cycles
+hwEventCounters1	Hardware events since boot 1
+hwEventCounters2	Hardware events since boot 2
+hwEventCounters3	Hardware events since boot 3
+hwEventCounters4	Hardware events since boot 4
+vvtEventRiseCounter1	vvtEventRiseCounter 1
+vvtEventRiseCounter2	vvtEventRiseCounter 2
+vvtEventRiseCounter3	vvtEventRiseCounter 3
+vvtEventRiseCounter4	vvtEventRiseCounter 4
+vvtEventFallCounter1	vvtEventFallCounter 1
+vvtEventFallCounter2	vvtEventFallCounter 2
+vvtEventFallCounter3	vvtEventFallCounter 3
+vvtEventFallCounter4	vvtEventFallCounter 4
+vvtCamCounter	Sync: total cams front counter
+mapVvt_MAP_AT_SPECIAL_POINT	InstantMAP at readout angle
+mapVvt_MAP_AT_DIFF	InstantMAP delta @ readout angles
+mapVvt_MAP_AT_CYCLE_COUNT	mapVvt_MAP_AT_CYCLE_COUNT
+mapVvt_sync_counter	Instant MAP sync counter
+mapVvt_min_point_counter	mapVvt_min_point_counter
+temp_mapVvt_index	temp_mapVvt_index
+mapVvt_CycleDelta	mapVvt_CycleDelta
+currentEngineDecodedPhase	Sync: Engine Phase
+triggerToothAngleError	Sync: trigger angle error
+triggerIgnoredToothCount	triggerIgnoredToothCount
+mapCamPrevToothAngle	Sync: MAP: prev angle
+isDecodingMapCam	isDecodingMapCam
+triggerElapsedUs	triggerElapsedUs
+binaryCamAtCrankRise	sync: Binary cam @ crank rise
+binaryCamAtCrankFall	sync: Binary cam @ crank fall
+polledBinaryPhaseSyncCount	sync: Binary cam phase syncs
+trgsynchronizationCounter	trgsync: wheel sync counter
+trgvvtToothDurations0	trgvvtToothDurations0
+trgvvtCurrentPosition	trgsync: Primary Position
+trgvvtToothPosition1	trgsync: Cam Position 1
+trgvvtToothPosition2	trgsync: Cam Position 2
+trgvvtToothPosition3	trgsync: Cam Position 3
+trgvvtToothPosition4	trgsync: Cam Position 4
+trgtriggerSyncGapRatio	trgSync: Trigger Latest Ratio
+trgm_preSyncFuelFired	trgm_preSyncFuelFired
+trgm_preSyncFuelNextToothEvent	trgm_preSyncFuelNextToothEvent
+trgm_preSyncEventsFired	trgm_preSyncEventsFired
+trgtriggerStateIndex	trgtriggerStateIndex
+trgtriggerCountersError	trgtriggerCountersError
+vvt1isynchronizationCounter	vvt1isync: wheel sync counter
+vvt1ivvtToothDurations0	vvt1ivvtToothDurations0
+vvt1ivvtCurrentPosition	vvt1isync: Primary Position
+vvt1ivvtToothPosition1	vvt1isync: Cam Position 1
+vvt1ivvtToothPosition2	vvt1isync: Cam Position 2
+vvt1ivvtToothPosition3	vvt1isync: Cam Position 3
+vvt1ivvtToothPosition4	vvt1isync: Cam Position 4
+vvt1itriggerSyncGapRatio	vvt1iSync: Trigger Latest Ratio
+vvt1im_preSyncFuelFired	vvt1im_preSyncFuelFired
+vvt1im_preSyncFuelNextToothEvent	vvt1im_preSyncFuelNextToothEvent
+vvt1im_preSyncEventsFired	vvt1im_preSyncEventsFired
+vvt1itriggerStateIndex	vvt1itriggerStateIndex
+vvt1itriggerCountersError	vvt1itriggerCountersError
+vvt1esynchronizationCounter	vvt1esync: wheel sync counter
+vvt1evvtToothDurations0	vvt1evvtToothDurations0
+vvt1evvtCurrentPosition	vvt1esync: Primary Position
+vvt1evvtToothPosition1	vvt1esync: Cam Position 1
+vvt1evvtToothPosition2	vvt1esync: Cam Position 2
+vvt1evvtToothPosition3	vvt1esync: Cam Position 3
+vvt1evvtToothPosition4	vvt1esync: Cam Position 4
+vvt1etriggerSyncGapRatio	vvt1eSync: Trigger Latest Ratio
+vvt1em_preSyncFuelFired	vvt1em_preSyncFuelFired
+vvt1em_preSyncFuelNextToothEvent	vvt1em_preSyncFuelNextToothEvent
+vvt1em_preSyncEventsFired	vvt1em_preSyncEventsFired
+vvt1etriggerStateIndex	vvt1etriggerStateIndex
+vvt1etriggerCountersError	vvt1etriggerCountersError
+vvt2isynchronizationCounter	vvt2isync: wheel sync counter
+vvt2ivvtToothDurations0	vvt2ivvtToothDurations0
+vvt2ivvtCurrentPosition	vvt2isync: Primary Position
+vvt2ivvtToothPosition1	vvt2isync: Cam Position 1
+vvt2ivvtToothPosition2	vvt2isync: Cam Position 2
+vvt2ivvtToothPosition3	vvt2isync: Cam Position 3
+vvt2ivvtToothPosition4	vvt2isync: Cam Position 4
+vvt2itriggerSyncGapRatio	vvt2iSync: Trigger Latest Ratio
+vvt2im_preSyncFuelFired	vvt2im_preSyncFuelFired
+vvt2im_preSyncFuelNextToothEvent	vvt2im_preSyncFuelNextToothEvent
+vvt2im_preSyncEventsFired	vvt2im_preSyncEventsFired
+vvt2itriggerStateIndex	vvt2itriggerStateIndex
+vvt2itriggerCountersError	vvt2itriggerCountersError
+vvt2esynchronizationCounter	vvt2esync: wheel sync counter
+vvt2evvtToothDurations0	vvt2evvtToothDurations0
+vvt2evvtCurrentPosition	vvt2esync: Primary Position
+vvt2evvtToothPosition1	vvt2esync: Cam Position 1
+vvt2evvtToothPosition2	vvt2esync: Cam Position 2
+vvt2evvtToothPosition3	vvt2esync: Cam Position 3
+vvt2evvtToothPosition4	vvt2esync: Cam Position 4
+vvt2etriggerSyncGapRatio	vvt2eSync: Trigger Latest Ratio
+vvt2em_preSyncFuelFired	vvt2em_preSyncFuelFired
+vvt2em_preSyncFuelNextToothEvent	vvt2em_preSyncFuelNextToothEvent
+vvt2em_preSyncEventsFired	vvt2em_preSyncEventsFired
+vvt2etriggerStateIndex	vvt2etriggerStateIndex
+vvt2etriggerCountersError	vvt2etriggerCountersError
+camResyncCounter	Resync counter
+triggerSyncState	Trigger sync state
+m_hasSynchronizedPhase	Fully synchronized
+crankToothGuardRejected	Sync: guard rejected teeth
+crankToothGuardRecovered	Sync: guard replayed teeth
+wallFuelCorrection	fuel wallwetting injection time
+wallFuel	Fuel on the wall
+isStableIdle	isStableIdle
+emaError	emaError
+liveDataExampleField	liveDataExampleField
+cc_cruiseState	cc_cruiseState
+cc_disabled	cc_disabled
+cc_off	cc_off
+cc_armed	cc_armed
+cc_engaged	cc_engaged
+cc_dfcoinhibit	cc_dfcoinhibit
+cc_cruiseControlUseVehicleSpeed	cc_cruiseControlUseVehicleSpeed
+cc_cruiseControlEnabled	cc_cruiseControlEnabled
+cc_unsafe	cc_unsafe
+cc_overspeed	cc_overspeed
+cc_underspeed	cc_underspeed
+cc_overrpm	cc_overrpm
+cc_underrpm	cc_underrpm
+cc_overtps	cc_overtps
+cc_badtps	cc_badtps
+cc_badpedal	cc_badpedal
+cc_overpedal	cc_overpedal
+cc_noetb	cc_noetb
+cc_overspeedband	cc_overspeedband
+cc_underspeedband	cc_underspeedband
+cc_overrpmband	cc_overrpmband
+cc_underrpmband	cc_underrpmband
+cc_maxpedal	cc_maxpedal
+cc_accdec_period	cc_accdec_period
+cc_disarm_pending	cc_disarm_pending
+cc_pedal_release_pending	cc_pedal_release_pending
+cc_warning	cc_warning
+cc_close_to_limit	cc_close_to_limit
+cc_pedal_latched	cc_pedal_latched
+cc_in_deadband	cc_in_deadband
+cc_recent_cut	cc_recent_cut
+cc_brake	cc_brake
+cc_clutch_down	cc_clutch_down
+cc_setpoint_speed	cc_setpoint_speed
+cc_clutch_up	cc_clutch_up
+cc_inhibitIdleIgnition	cc_inhibitIdleIgnition
+cc_setpoint_rpm	cc_setpoint_rpm
+cc_error_speed	cc_error_speed
+cc_error_rpm	cc_error_rpm
+cc_adjustment	cc_adjustment
+cc_pedalAtEngagePct	cc_pedalAtEngagePct
+cc_tpsSetpoint	cc_tpsSetpoint
+cc_etb_target	cc_etb_target
+cc_etb_from_engine	cc_etb_from_engine
+assistedEtbActive	assistedEtbActive
+assistedEtbPhaseLatch	assistedEtbPhaseLatch
+assistedEtbWaveTypeCurrent	assistedEtbWaveTypeCurrent
+assistedEtbTargetPct	assistedEtbTargetPct
+assistedEtbRiseTimeSec	assistedEtbRiseTimeSec
+assistedEtbOvershootPct	assistedEtbOvershootPct
+assistedEtbSettlingTimeSec	assistedEtbSettlingTimeSec
+assistedEtbSuggestedP	assistedEtbSuggestedP
+assistedEtbSuggestedI	assistedEtbSuggestedI
+assistedEtbSuggestedD	assistedEtbSuggestedD
+assistedEtbNowSec	assistedEtbNowSec
+assistedEtbPhase	assistedEtbPhase
+assistedEtbPeriod	assistedEtbPeriod
+assistedEtbIteration	assistedEtbIteration
+etbFeedForwardTuneActive	etbFeedForwardTuneActive
+etbFeedForwardTuneFailed	etbFeedForwardTuneFailed
+etbFeedForwardTuneMotorPaused	etbFeedForwardTuneMotorPaused
+etbFeedForwardTuneFuelSparkCut	etbFeedForwardTuneFuelSparkCut
+etbFeedForwardTunePhase	etbFeedForwardTunePhase
+etbFeedForwardTuneResult	etbFeedForwardTuneResult
+etbFeedForwardTuneProgress	etbFeedForwardTuneProgress
+etbFeedForwardTuneTargetIndex	etbFeedForwardTuneTargetIndex
+etbFeedForwardTuneNeutralTps	etbFeedForwardTuneNeutralTps
+etbFeedForwardTuneScoreBefore	etbFeedForwardTuneScoreBefore
+etbFeedForwardTuneScoreAfter	etbFeedForwardTuneScoreAfter
+etbFeedForwardTuneImprovementPct	etbFeedForwardTuneImprovementPct
+idleState	idleState
+baseIdlePosition	idle: base value
+iacByTpsTaper	idle: iacByTpsTaper portion
+alternatorIdleUpConditionedDuty	idle: alt duty (conditioned)
+alternatorIdleUpAirAdder	idle: alt idle-up air adder
+mightResetPid	idle: mightResetPid
+shouldResetPid	Idle: shouldResetPid
+wasResetPid	Idle: wasResetPid
+isCranking	Idle: cranking
+isEngineStopped	Idle: engine stopped
+isIacTableForCoasting	isIacTableForCoasting
+needReset	Idle: reset
+isInDeadZone	Idle: dead zone
+isBlipping	isBlipping
+badTps	badTps
+looksLikeRunning	looksLikeRunning
+looksLikeCoasting	looksLikeCoasting
+looksLikeCrankToIdle	looksLikeCrankToIdle
+isIdleCoasting	Idle: coasting
+isIdleClosedLoop	Idle: Closed loop active
+isIdling	Idle: idling
+m_isCoastingAdvance	Idle: is coasting advance
+iacForceCloseActive	Idle: IAC force closed
+idleTarget	Idle: Target RPM
+targetRpmByClt	Idle: Target RPM base
+targetRpmAc	Idle: Target A/C RPM
+alternatorIdleUpRpmAdder	idle: alt idle-up RPM adder
+idle_m_last_phase	Idle: phase
+iacByRpmTaper	idle: iacByRpmTaper portion
+luaAdd	idle: Lua Adder
+m_lastTargetRpm	m_lastTargetRpm
+idleClosedLoop	Closed loop
+currentIdlePosition	Idle: Position
+idleTargetAirmass	Target airmass
+idleTargetFlow	Target airflow
+idleTargetError	Idle: Target ERROR
+idle_timeInIdle	idle_timeInIdle
+idle_deltaRpmAdj	idle_deltaRpmAdj
+crankTaperFraction	idle: crank-to-run taper
+coastingIdleEntryRpm	Idle: coasting reference
+coastingRpmAboveIdle	Idle: coasting delta RPM
+coastingAirAdder	Idle: coasting air adder
+etb1etbCurrentTarget	etb1ETB: target for current pedal
+etb1targetWithIdlePosition	etb1ETB: target with idle
+etb1trim	etb1ETB: trim
+etb1boardEtbAdjustment	etb1boardEtbAdjustment
+etb1adjustedEtbTarget	etb1ETB with adjustments
+etb1luaAdjustment	etb1ETB: luaAdjustment
+etb1luaAbsolutePosition	etb1ETB: luaAbsolutePosition
+etb1m_adjustedTarget	etb1Adjusted target
+etb1m_wastegatePosition	etb1DC: wastegatePosition
+etb1m_lastPidDtMs	etb1EBT: last PID dT
+etb1etbFeedForward	etb1etbFeedForward
+etb1integralError	etb1Integral error
+etb1etbRevLimitActive	etb1etbRevLimitActive
+etb1jamDetected	etb1jamDetected
+etb1validPlantPosition	etb1validPlantPosition
+etb1etbTpsErrorCounter	etb1ETB TPS error counter
+etb1etbPpsErrorCounter	etb1ETB pedal error counter
+etb1etbErrorCode	etb1etbErrorCode
+etb1etbErrorCodeBlinker	etb1etbErrorCodeBlinker
+etb1tcEtbDrop	etb1ETB traction control
+etb1etbErrorTimer	etb1ETB: TPS/PPS fault timer
+etb1jamTimer	etb1ETB jam timer
+etb1state	etb1state
+etb2etbCurrentTarget	etb2ETB: target for current pedal
+etb2targetWithIdlePosition	etb2ETB: target with idle
+etb2trim	etb2ETB: trim
+etb2boardEtbAdjustment	etb2boardEtbAdjustment
+etb2adjustedEtbTarget	etb2ETB with adjustments
+etb2luaAdjustment	etb2ETB: luaAdjustment
+etb2luaAbsolutePosition	etb2ETB: luaAbsolutePosition
+etb2m_adjustedTarget	etb2Adjusted target
+etb2m_wastegatePosition	etb2DC: wastegatePosition
+etb2m_lastPidDtMs	etb2EBT: last PID dT
+etb2etbFeedForward	etb2etbFeedForward
+etb2integralError	etb2Integral error
+etb2etbRevLimitActive	etb2etbRevLimitActive
+etb2jamDetected	etb2jamDetected
+etb2validPlantPosition	etb2validPlantPosition
+etb2etbTpsErrorCounter	etb2ETB TPS error counter
+etb2etbPpsErrorCounter	etb2ETB pedal error counter
+etb2etbErrorCode	etb2etbErrorCode
+etb2etbErrorCodeBlinker	etb2etbErrorCodeBlinker
+etb2tcEtbDrop	etb2ETB traction control
+etb2etbErrorTimer	etb2ETB: TPS/PPS fault timer
+etb2jamTimer	etb2ETB jam timer
+etb2state	etb2state
+wb1stateCode	wb1WBO: State code
+wb1heaterDuty	wb1WBO: Heater duty
+wb1pumpDuty	wb1WBO: Pump duty
+wb1isValid	wb1isValid
+wb1canSilent	wb1canSilent
+wb1allowed	wb1allowed
+wb1fwUnsupported	wb1fwUnsupported
+wb1fwOutdated	wb1fwOutdated
+wb1tempC	wb1WBO: Temperature
+wb1nernstVoltage	wb1WBO: Nernst Voltage
+wb1esr	wb1WBO: ESR
+wb2stateCode	wb2WBO: State code
+wb2heaterDuty	wb2WBO: Heater duty
+wb2pumpDuty	wb2WBO: Pump duty
+wb2isValid	wb2isValid
+wb2canSilent	wb2canSilent
+wb2allowed	wb2allowed
+wb2fwUnsupported	wb2fwUnsupported
+wb2fwOutdated	wb2fwOutdated
+wb2tempC	wb2WBO: Temperature
+wb2nernstVoltage	wb2WBO: Nernst Voltage
+wb2esr	wb2WBO: ESR
+wb3stateCode	wb3WBO: State code
+wb3heaterDuty	wb3WBO: Heater duty
+wb3pumpDuty	wb3WBO: Pump duty
+wb3isValid	wb3isValid
+wb3canSilent	wb3canSilent
+wb3allowed	wb3allowed
+wb3fwUnsupported	wb3fwUnsupported
+wb3fwOutdated	wb3fwOutdated
+wb3tempC	wb3WBO: Temperature
+wb3nernstVoltage	wb3WBO: Nernst Voltage
+wb3esr	wb3WBO: ESR
+wb4stateCode	wb4WBO: State code
+wb4heaterDuty	wb4WBO: Heater duty
+wb4pumpDuty	wb4WBO: Pump duty
+wb4isValid	wb4isValid
+wb4canSilent	wb4canSilent
+wb4allowed	wb4allowed
+wb4fwUnsupported	wb4fwUnsupported
+wb4fwOutdated	wb4fwOutdated
+wb4tempC	wb4WBO: Temperature
+wb4nernstVoltage	wb4WBO: Nernst Voltage
+wb4esr	wb4WBO: ESR
+wb5stateCode	wb5WBO: State code
+wb5heaterDuty	wb5WBO: Heater duty
+wb5pumpDuty	wb5WBO: Pump duty
+wb5isValid	wb5isValid
+wb5canSilent	wb5canSilent
+wb5allowed	wb5allowed
+wb5fwUnsupported	wb5fwUnsupported
+wb5fwOutdated	wb5fwOutdated
+wb5tempC	wb5WBO: Temperature
+wb5nernstVoltage	wb5WBO: Nernst Voltage
+wb5esr	wb5WBO: ESR
+wb6stateCode	wb6WBO: State code
+wb6heaterDuty	wb6WBO: Heater duty
+wb6pumpDuty	wb6WBO: Pump duty
+wb6isValid	wb6isValid
+wb6canSilent	wb6canSilent
+wb6allowed	wb6allowed
+wb6fwUnsupported	wb6fwUnsupported
+wb6fwOutdated	wb6fwOutdated
+wb6tempC	wb6WBO: Temperature
+wb6nernstVoltage	wb6WBO: Nernst Voltage
+wb6esr	wb6WBO: ESR
+wb7stateCode	wb7WBO: State code
+wb7heaterDuty	wb7WBO: Heater duty
+wb7pumpDuty	wb7WBO: Pump duty
+wb7isValid	wb7isValid
+wb7canSilent	wb7canSilent
+wb7allowed	wb7allowed
+wb7fwUnsupported	wb7fwUnsupported
+wb7fwOutdated	wb7fwOutdated
+wb7tempC	wb7WBO: Temperature
+wb7nernstVoltage	wb7WBO: Nernst Voltage
+wb7esr	wb7WBO: ESR
+wb8stateCode	wb8WBO: State code
+wb8heaterDuty	wb8WBO: Heater duty
+wb8pumpDuty	wb8WBO: Pump duty
+wb8isValid	wb8isValid
+wb8canSilent	wb8canSilent
+wb8allowed	wb8allowed
+wb8fwUnsupported	wb8fwUnsupported
+wb8fwOutdated	wb8fwOutdated
+wb8tempC	wb8WBO: Temperature
+wb8nernstVoltage	wb8WBO: Nernst Voltage
+wb8esr	wb8WBO: ESR
+dcOutput0	DC: output0
+isEnabled0_int	DC: en0
+isEnabled0	isEnabled0
+value0	SENT ch0 value0
+value1	SENT ch0 value1
+errorRate	SENT ch0 error rate
+vvtTarget	vvtTarget
+vvtOutput	vvtOutput
+lambdaCurrentlyGood	lambdaCurrentlyGood
+lambdaMonitorCut	lambdaMonitorCut
+lambdaTimeSinceGood	lambdaTimeSinceGood
+sparkDuration1	Spark duration 1
+sparkDuration2	Spark duration 2
+sparkDuration3	Spark duration 3
+sparkDuration4	Spark duration 4
+ltftCntHit	LTFT learning: hits
+ltftCntMiss	LTFT learning: miss
+ltftCntDeadband	LTFT learning: in deadband
+ltftLearning	LTFT learning
+ltftCorrecting	LTFT correcting
+ltftSavePending	LTFT saving
+ltftLoadPending	LTFT loading calibration
+ltftNeedBackup	ltftNeedBackup
+ltftLoadError	LTFT loading calibration error
+ltftDeadBand	LTFT Deadband
+ltftHit	LTFT Hit
+ltftMiss	LTFT Miss
+ltftSDSavePending	LTFTSD
+ltftPageRefreshFlag	LTFT page refresh flag
+last_ltft_save_uptime	last_ltft_save_uptime
+ltftCorrection1	LTFT: Bank 1
+ltftCorrection2	LTFT: Bank 2
+ltftAccummulatedCorrection1	LTFT: Total Bank 1
+ltftAccummulatedCorrection2	LTFT: Total Bank 2
+stftCorrectionState	stftCorrectionState
+stftLearningState1	stftLearningState 1
+stftLearningState2	stftLearningState 2
+stftInputError1	STFT: input Lambda error 1
+stftInputError2	STFT: input Lambda error 2
+totalFuelConsumedGrams	totalFuelConsumedGrams
+totalDistanceMeters	totalDistanceMeters
+totalEngineSeconds	totalEngineSeconds
+longStorageWriteCount	longStorageWriteCount
+longStorageWriteErrors	longStorageWriteErrors
+rpmBandSeconds1	rpmBandSeconds 1
+rpmBandSeconds2	rpmBandSeconds 2
+rpmBandSeconds3	rpmBandSeconds 3
+rpmBandSeconds4	rpmBandSeconds 4
+rpmBandSeconds5	rpmBandSeconds 5
+rpmBandSeconds6	rpmBandSeconds 6
+rpmBandSeconds7	rpmBandSeconds 7
+rpmBandSeconds8	rpmBandSeconds 8
+rpmBandSeconds9	rpmBandSeconds 9
+rpmBandSeconds10	rpmBandSeconds 10
+loadBandSeconds1	loadBandSeconds 1
+loadBandSeconds2	loadBandSeconds 2
+loadBandSeconds3	loadBandSeconds 3
+loadBandSeconds4	loadBandSeconds 4
+loadBandSeconds5	loadBandSeconds 5
+loadBandSeconds6	loadBandSeconds 6
+loadBandSeconds7	loadBandSeconds 7
+loadBandSeconds8	loadBandSeconds 8
+loadBandSeconds9	loadBandSeconds 9
+loadBandSeconds10	loadBandSeconds 10
+tripFuelConsumedGramsA	tripFuelConsumedGramsA
+tripFuelConsumedGramsB	tripFuelConsumedGramsB
+tripFuelConsumedGramsC	tripFuelConsumedGramsC
+tripDistanceMetersA	tripDistanceMetersA
+tripDistanceMetersB	tripDistanceMetersB
+tripDistanceMetersC	tripDistanceMetersC
+isVvlTpsCondition	isVvlTpsCondition
+isVvlCltCondition	isVvlCltCondition
+isVvlMapCondition	isVvlMapCondition
+isVvlMinimumMapCondition	isVvlMinimumMapCondition
+isVvlAfrCondition	isVvlAfrCondition
+isVvlRpmCondition	isVvlRpmCondition
+isVvlCondition	isVvlCondition
+isVvlMinOilPressureCondition	isVvlMinOilPressureCondition
+isVvlOverrideActive	isVvlOverrideActive
+evapPurgeActive	Purge active
+evapRunningCondition	Engine running
+evapStartDelayCondition	Start delay done
+evapCltCondition	CLT OK
+evapIatCondition	IAT OK
+evapRpmCondition	RPM OK
+evapTpsCondition	TPS OK
+evapMapCondition	Vacuum OK
+evapFuelCutCondition	No fuel cut
+evapClosedLoopCondition	Closed loop OK
+evapIdleCondition	Idle gate OK
+evapLearnActive	Vapour learning
+evapPurgeState	Purge state
+evapPurgeDuty	Purge valve duty
+evapPurgeTargetDuty	Purge duty target
+evapPurgeBaseDuty	Purge duty from RPM curve
+evapFuelCorrection	Purge fuel multiplier
+evapVaporLearned	Learned vapour concentration
+evapPurgeActiveSec	Purge active time
+obwbLambda	Onboard WBO: Lambda
+obwbAfr	Onboard WBO: AFR
+obwbNernstDc	Onboard WBO: Nernst DC
+obwbPumpCurrent	Onboard WBO: Pump current
+obwbPumpTarget	Onboard WBO: Pump target (DAC req)
+obwbSensorTemp	Onboard WBO: Sensor temp
+obwbSensorEsr	Onboard WBO: Sensor ESR
+obwbAdcUm	Onboard WBO: ADC Um raw
+obwbAdcIp	Onboard WBO: ADC Ip raw
+obwbAdcVm	Onboard WBO: ADC Vm raw
+obwbHeaterDuty	Onboard WBO: Heater duty
+obwbHeaterState	Onboard WBO: Heater state
+obwbIsValid	obwbIsValid
+performanceTimerState	Performance timer state
+performanceCalibrationState	3D calibration state
+performanceTimingSource	Timing speed source
+performanceMilestones	Milestone bit mask
+performanceAccelLon	Vehicle longitudinal accel
+performanceAccelLat	Vehicle lateral accel
+performanceAccelVert	Vehicle vertical dynamic accel
+performanceMountPitch	Accelerometer mount pitch
+performanceMountRoll	Accelerometer mount roll
+performanceElapsed	Run elapsed time
+performanceDistance	Run distance
+performanceSpeed	Timer speed
+performancePeakAccel	Peak longitudinal accel
+performancePeakLateral	Peak absolute lateral accel
+performanceSixtyFoot	0-60 foot time
+performanceZeroTo60Mph	0-60 mph time
+performanceZeroTo100Kph	0-100 km/h time
+performanceEighthMile	1/8 mile time
+performanceEighthMileSpeed	1/8 mile trap speed
+performanceQuarterMile	1/4 mile time
+performanceQuarterMileSpeed	1/4 mile trap speed
+performanceHundredTo200Kph	100-200 km/h time
+performanceSixtyTo130Mph	60-130 mph time
